@@ -1,0 +1,2151 @@
+{
+  "assessment_type": "cpu_experimental",
+  "official_scorecard": false,
+  "competition_panel_compliance": "NOT ELIGIBLE: this release intentionally uses one classical CPU model family. It does not satisfy the brief's mandatory two-independent-family requirement unless the organisers grant an explicit exception.",
+  "plan_id": "PLN-FUE-018",
+  "plan_version": "1.1",
+  "rubric_version": "1.0",
+  "run_id": "CPU-659d105080e2-PLN-FUE-018",
+  "judges": [
+    {
+      "model": "v11b-strict (ordinal, C=0.1)",
+      "family": "cpu:linear-ordinal-logistic (scikit-learn)",
+      "local": true,
+      "fitted_independently": true,
+      "sampling_temperature": "not_applicable (deterministic CPU estimator; no sampling, no API call)",
+      "artifact_sha256": "sha256:659d105080e2a861c5e6bd39e97747bcdc55a631e0c0d6f4751b83cd0e2fb3e2"
+    }
+  ],
+  "estimator": {
+    "method": "cpu: deterministic checks + evidence facets + ordinal",
+    "configuration": "v11b-strict",
+    "engine": "cpu-1.1",
+    "feature_version": "feat-11",
+    "evidence_version": "ev-9",
+    "artifact_sha256": "sha256:659d105080e2a861c5e6bd39e97747bcdc55a631e0c0d6f4751b83cd0e2fb3e2",
+    "training_groups": [
+      "PLN-AIR-014",
+      "PLN-FLD-011",
+      "PLN-FOG-019",
+      "PLN-OIL-020",
+      "PLN-PRT-013",
+      "PLN-SND-021",
+      "PLN-WTR-001"
+    ],
+    "excluded_groups": [],
+    "family": null,
+    "local": true,
+    "uncertainty": "raw class probabilities are not calibrated confidence; development grouped-CV metrics are in EXPERIMENTS.md"
+  },
+  "criteria": [
+    {
+      "id": "1.1",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "This plan is issued under Madinat Al Sahil Emergency Management Regulation No. 4 of 2022, Article 12 (activation) and Article 21 (power to direct the distribution of essential supplies), both held by the Emergency Management Office",
+      "section_ref": "1.3",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "This plan is issued under Madinat Al Sahil Emergency Management Regulation No. 4 of 2022, Article 12 (activation) and Article 21 (power to direct the distribution of essential supplies), both held by the Emergency Management Office",
+        "section_ref": "1.3",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "legal",
+          "organisation"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "1.3"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "This plan is issued under Madinat Al Sahil Emergency Management Regulation No. 4 of 2022, Article 12 (activation) and Article 21 (power to direct the distribution of essential supplies), both held by the Emergency Management Office",
+        "section_ref": "1.3",
+        "reason": "estimate 3; anchor elements present: legal, organisation; missing: none"
+      }
+    },
+    {
+      "id": "1.2",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Binding standards: the national emergency management standard, 2024 edition, for all entities; the national petroleum storage standard, 2020 edition, for the terminal operator and filling-station operators",
+      "section_ref": "1.3",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Binding standards: the national emergency management standard, 2024 edition, for all entities; the national petroleum storage standard, 2020 edition, for the terminal operator and filling-station operators",
+        "section_ref": "1.3",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "binds",
+          "edition",
+          "standard"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "1.3"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Binding standards: the national emergency management standard, 2024 edition, for all entities; the national petroleum storage standard, 2020 edition, for the terminal operator and filling-station operators",
+        "section_ref": "1.3",
+        "reason": "estimate 3; anchor elements present: binds, edition, standard; missing: none"
+      }
+    },
+    {
+      "id": "1.3",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Delegation: at Level 2 the Director General of the Emergency Management Office delegates the Article 21 power to the Head of Energy Resilience",
+      "section_ref": "1.3",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Delegation: at Level 2 the Director General of the Emergency Management Office delegates the Article 21 power to the Head of Energy Resilience",
+        "section_ref": "1.3",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "delegate",
+          "level",
+          "position"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "1.3"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Delegation: at Level 2 the Director General of the Emergency Management Office delegates the Article 21 power to the Head of Energy Resilience",
+        "section_ref": "1.3",
+        "reason": "estimate 3; anchor elements present: delegate, level, position; missing: none"
+      }
+    },
+    {
+      "id": "1.4",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Area: the whole municipal area, 410 km², and the terminal",
+      "section_ref": "1.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Area: the whole municipal area, 410 km², and the terminal",
+        "section_ref": "1.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "area",
+          "quantity"
+        ],
+        "missing_core": [
+          "population",
+          "time_frame"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "1.1",
+            "1.2"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Area: the whole municipal area, 410 km², and the terminal",
+        "section_ref": "1.2",
+        "reason": "estimate 3; anchor elements present: area, quantity; missing: population, time_frame"
+      }
+    },
+    {
+      "id": "1.5",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "a) City demand is 6,000 m³ of fuel per day",
+      "section_ref": "1.4",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "a) City demand is 6,000 m³ of fuel per day",
+        "section_ref": "1.4",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "assumption",
+          "quantity"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "1.4"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "a) City demand is 6,000 m³ of fuel per day",
+        "section_ref": "1.4",
+        "reason": "estimate 3; anchor elements present: assumption, quantity; missing: none"
+      }
+    },
+    {
+      "id": "2.1",
+      "score": 4,
+      "judge_scores": [
+        4
+      ],
+      "score_exact": 4.0,
+      "quote": "It answers risk register entry RSK-FUE-018, \"Interruption of tanker discharge at the Coastal Fuel Terminal for 5 days or more after storm damage to the fuel berth, with city stocks falling below 3 days of demand\", rated High",
+      "section_ref": "1.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "It answers risk register entry RSK-FUE-018, \"Interruption of tanker discharge at the Coastal Fuel Terminal for 5 days or more after storm damage to the fuel berth, with city stocks falling below 3 days of demand\", rated High",
+        "section_ref": "1.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "quantity",
+          "risk_ref"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "1.1",
+            "1.2"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 4,
+        "quote": "It answers risk register entry RSK-FUE-018, \"Interruption of tanker discharge at the Coastal Fuel Terminal for 5 days or more after storm damage to the fuel berth, with city stocks falling below 3 days of demand\", rated High",
+        "section_ref": "1.1",
+        "reason": "estimate 4; anchor elements present: quantity, risk_ref; missing: none"
+      }
+    },
+    {
+      "id": "2.2",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Time frame: from the first storm forecast until normal stocks return, for up to 14 days",
+      "section_ref": "1.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Time frame: from the first storm forecast until normal stocks return, for up to 14 days",
+        "section_ref": "1.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "duration",
+          "phase",
+          "transition"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "1.2",
+            "3.3",
+            "3.4",
+            "3.5",
+            "3.6"
+          ],
+          "xref_units": [
+            "6.2"
+          ],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Time frame: from the first storm forecast until normal stocks return, for up to 14 days",
+        "section_ref": "1.2",
+        "reason": "estimate 3; anchor elements present: duration, phase, transition; missing: none"
+      }
+    },
+    {
+      "id": "2.3",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "It answers risk register entry RSK-FUE-018, \"Interruption of tanker discharge at the Coastal Fuel Terminal for 5 days or more after storm damage to the fuel berth, with city stocks falling below 3 days of demand\", rated High",
+      "section_ref": "1.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "It answers risk register entry RSK-FUE-018, \"Interruption of tanker discharge at the Coastal Fuel Terminal for 5 days or more after storm damage to the fuel berth, with city stocks falling below 3 days of demand\", rated High",
+        "section_ref": "1.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "quantity",
+          "rating"
+        ],
+        "missing_core": [
+          "tolerable"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "1.1",
+            "1.2",
+            "2"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "It answers risk register entry RSK-FUE-018, \"Interruption of tanker discharge at the Coastal Fuel Terminal for 5 days or more after storm damage to the fuel berth, with city stocks falling below 3 days of demand\", rated High",
+        "section_ref": "1.1",
+        "reason": "estimate 3; anchor elements present: quantity, rating; missing: tolerable"
+      }
+    },
+    {
+      "id": "2.4",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Knock-on hazards: queues and traffic at filling stations, handled by the Police Traffic Operations Commander; and loss of fuel for the Al Sahil Power Station (AST-0011) standby units, handled by the Terminal Manager through priority allocation",
+      "section_ref": "1.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Knock-on hazards: queues and traffic at filling stations, handled by the Police Traffic Operations Commander; and loss of fuel for the Al Sahil Power Station (AST-0011) standby units, handled by the Terminal Manager through priority allocation",
+        "section_ref": "1.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "knockon",
+          "position"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "1.1",
+            "1.2"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Knock-on hazards: queues and traffic at filling stations, handled by the Police Traffic Operations Commander; and loss of fuel for the Al Sahil Power Station (AST-0011) standby units, handled by the Terminal Manager through priority allocation",
+        "section_ref": "1.2",
+        "reason": "estimate 3; anchor elements present: knockon, position; missing: none"
+      }
+    },
+    {
+      "id": "3.1",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Level 1 tops up stocks; Level 2 opens the Emergency Operations Centre and limits sales; Level 3 starts full rationing",
+      "section_ref": "3.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Level 1 tops up stocks; Level 2 opens the Emergency Operations Centre and limits sales; Level 3 starts full rationing",
+        "section_ref": "3.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "activates",
+          "level"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "3.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Level 1 tops up stocks; Level 2 opens the Emergency Operations Centre and limits sales; Level 3 starts full rationing",
+        "section_ref": "3.1",
+        "reason": "estimate 3; anchor elements present: activates, level; missing: none"
+      }
+    },
+    {
+      "id": "3.2",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Level 2 is declared by the Head of Energy Resilience when city stocks fall below 5 days of demand",
+      "section_ref": "3.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Level 2 is declared by the Head of Energy Resilience when city stocks fall below 5 days of demand",
+        "section_ref": "3.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "level",
+          "trigger_quant"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "3.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Level 2 is declared by the Head of Energy Resilience when city stocks fall below 5 days of demand",
+        "section_ref": "3.1",
+        "reason": "estimate 3; anchor elements present: level, trigger_quant; missing: none"
+      }
+    },
+    {
+      "id": "3.3",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Level 1 is declared by the Terminal Manager when a storm is forecast to close the fuel berth within 72 hours",
+      "section_ref": "3.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Level 1 is declared by the Terminal Manager when a storm is forecast to close the fuel berth within 72 hours",
+        "section_ref": "3.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "declare",
+          "level",
+          "position"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "3.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Level 1 is declared by the Terminal Manager when a storm is forecast to close the fuel berth within 72 hours",
+        "section_ref": "3.1",
+        "reason": "estimate 3; anchor elements present: declare, level, position; missing: none"
+      }
+    },
+    {
+      "id": "3.4",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "The Emergency Management Office Duty Officer sends each declaration within 1 hour through the city crisis information system to the terminal, filling-station operators, Police, both hospitals, the Water Utility and the Electricity Company",
+      "section_ref": "3.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The Emergency Management Office Duty Officer sends each declaration within 1 hour through the city crisis information system to the terminal, filling-station operators, Police, both hospitals, the Water Utility and the Electricity Company",
+        "section_ref": "3.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "channel",
+          "recipients",
+          "timing"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "3.1",
+            "3.2",
+            "7.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "The Emergency Management Office Duty Officer sends each declaration within 1 hour through the city crisis information system to the terminal, filling-station operators, Police, both hospitals, the Water Utility and the Electricity Company",
+        "section_ref": "3.2",
+        "reason": "estimate 3; anchor elements present: channel, recipients, timing; missing: none"
+      }
+    },
+    {
+      "id": "3.5",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "The Director General notifies the national emergency authority duty desk when stocks fall below 2 days of demand",
+      "section_ref": "3.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The Director General notifies the national emergency authority duty desk when stocks fall below 2 days of demand",
+        "section_ref": "3.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "national",
+          "position",
+          "trigger_quant"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "3.1",
+            "3.2",
+            "5.2"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "The Director General notifies the national emergency authority duty desk when stocks fall below 2 days of demand",
+        "section_ref": "3.2",
+        "reason": "estimate 3; anchor elements present: national, position, trigger_quant; missing: none"
+      }
+    },
+    {
+      "id": "4.1",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "The Head of Energy Resilience exercises the lead from Level 2",
+      "section_ref": "4.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The Head of Energy Resilience exercises the lead from Level 2",
+        "section_ref": "4.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "lead",
+          "position"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "4.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "The Head of Energy Resilience exercises the lead from Level 2",
+        "section_ref": "4.1",
+        "reason": "estimate 3; anchor elements present: lead, position; missing: none"
+      }
+    },
+    {
+      "id": "4.2",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Both hospitals, the Water Utility and the Electricity Company: fill standby tanks at T-48 hours and report levels daily",
+      "section_ref": "4.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Both hospitals, the Water Utility and the Electricity Company: fill standby tanks at T-48 hours and report levels daily",
+        "section_ref": "4.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "organisation",
+          "timing"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "4.2"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Both hospitals, the Water Utility and the Electricity Company: fill standby tanks at T-48 hours and report levels daily",
+        "section_ref": "4.2",
+        "reason": "estimate 3; anchor elements present: organisation, timing; missing: none"
+      }
+    },
+    {
+      "id": "4.3",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Head of Energy Resilience (deputy: Energy Resilience Officer); Terminal Manager (deputy: Operations Superintendent); Emergency Operations Centre Logistics Cell Lead (deputy: Logistics Officer); Emergency Management Office Duty Officer (deputy: Assistant Duty Officer); Police Traffic Operations Commander (deputy: Duty Traffic Officer",
+      "section_ref": "4.3",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Head of Energy Resilience (deputy: Energy Resilience Officer); Terminal Manager (deputy: Operations Superintendent); Emergency Operations Centre Logistics Cell Lead (deputy: Logistics Officer); Emergency Management Office Duty Officer (deputy: Assistant Duty Officer); Police Traffic Operations Commander (deputy: Duty Traffic Officer",
+        "section_ref": "4.3",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "position"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "4.3"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Head of Energy Resilience (deputy: Energy Resilience Officer); Terminal Manager (deputy: Operations Superintendent); Emergency Operations Centre Logistics Cell Lead (deputy: Logistics Officer); Emergency Management Office Duty Officer (deputy: Assistant Duty Officer); Police Traffic Operations Commander (deputy: Duty Traffic Officer",
+        "section_ref": "4.3",
+        "reason": "estimate 3; anchor elements present: position; missing: none"
+      }
+    },
+    {
+      "id": "4.4",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Head of Energy Resilience (deputy: Energy Resilience Officer); Terminal Manager (deputy: Operations Superintendent); Emergency Operations Centre Logistics Cell Lead (deputy: Logistics Officer); Emergency Management Office Duty Officer (deputy: Assistant Duty Officer); Police Traffic Operations Commander (deputy: Duty Traffic Officer",
+      "section_ref": "4.3",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Head of Energy Resilience (deputy: Energy Resilience Officer); Terminal Manager (deputy: Operations Superintendent); Emergency Operations Centre Logistics Cell Lead (deputy: Logistics Officer); Emergency Management Office Duty Officer (deputy: Assistant Duty Officer); Police Traffic Operations Commander (deputy: Duty Traffic Officer",
+        "section_ref": "4.3",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "alternate",
+          "position"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "4.3"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Head of Energy Resilience (deputy: Energy Resilience Officer); Terminal Manager (deputy: Operations Superintendent); Emergency Operations Centre Logistics Cell Lead (deputy: Logistics Officer); Emergency Management Office Duty Officer (deputy: Assistant Duty Officer); Police Traffic Operations Commander (deputy: Duty Traffic Officer",
+        "section_ref": "4.3",
+        "reason": "estimate 3; anchor elements present: alternate, position; missing: none"
+      }
+    },
+    {
+      "id": "4.5",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "The Head of Energy Resilience commits road tankers up to the limit in Section 6.1",
+      "section_ref": "4.4",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The Head of Energy Resilience commits road tankers up to the limit in Section 6.1",
+        "section_ref": "4.4",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "commit",
+          "limit",
+          "position"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "4.4",
+            "5.2",
+            "B"
+          ],
+          "xref_units": [
+            "6.1"
+          ],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "The Head of Energy Resilience commits road tankers up to the limit in Section 6.1",
+        "section_ref": "4.4",
+        "reason": "estimate 3; anchor elements present: commit, limit, position; missing: none"
+      }
+    },
+    {
+      "id": "5.1",
+      "score": 4,
+      "judge_scores": [
+        4
+      ],
+      "score_exact": 4.0,
+      "quote": "Terminal stock at start: 42,000 m³ (RES-0486",
+      "section_ref": "B",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Terminal stock at start: 42,000 m³ (RES-0486",
+        "section_ref": "B",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "quantity",
+          "resource_ref",
+          "resource_ref"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "4.4",
+            "6.2",
+            "B"
+          ],
+          "xref_units": [
+            "6.1"
+          ],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 4,
+        "quote": "Terminal stock at start: 42,000 m³ (RES-0486",
+        "section_ref": "B",
+        "reason": "estimate 4; anchor elements present: quantity, resource_ref, resource_ref; missing: none"
+      }
+    },
+    {
+      "id": "5.2",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Road tankers: need 60, available 45 (RES-0485), shortfall of 15 for the protracted phase; the Head of Energy Resilience will contract 15 more by 31 March 2027",
+      "section_ref": "B",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Road tankers: need 60, available 45 (RES-0485), shortfall of 15 for the protracted phase; the Head of Energy Resilience will contract 15 more by 31 March 2027",
+        "section_ref": "B",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "available",
+          "date",
+          "need",
+          "shortfall"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "4.4",
+            "6.2",
+            "B"
+          ],
+          "xref_units": [
+            "6.1"
+          ],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Road tankers: need 60, available 45 (RES-0485), shortfall of 15 for the protracted phase; the Head of Energy Resilience will contract 15 more by 31 March 2027",
+        "section_ref": "B",
+        "reason": "estimate 3; anchor elements present: available, date, need, shortfall; missing: none"
+      }
+    },
+    {
+      "id": "5.3",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Road tankers: need 60, available 45 (RES-0485), shortfall of 15 for the protracted phase; the Head of Energy Resilience will contract 15 more by 31 March 2027",
+      "section_ref": "B",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Road tankers: need 60, available 45 (RES-0485), shortfall of 15 for the protracted phase; the Head of Energy Resilience will contract 15 more by 31 March 2027",
+        "section_ref": "B",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "phase",
+          "shortfall",
+          "shortfall"
+        ],
+        "missing_core": [
+          "quantity"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "4.4",
+            "6.2",
+            "B"
+          ],
+          "xref_units": [
+            "6.1"
+          ],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Road tankers: need 60, available 45 (RES-0485), shortfall of 15 for the protracted phase; the Head of Energy Resilience will contract 15 more by 31 March 2027",
+        "section_ref": "B",
+        "reason": "estimate 3; anchor elements present: phase, shortfall, shortfall; missing: quantity"
+      }
+    },
+    {
+      "id": "5.4",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Road tankers: need 60, available 45 (RES-0485), shortfall of 15 for the protracted phase; the Head of Energy Resilience will contract 15 more by 31 March 2027",
+      "section_ref": "B",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Road tankers: need 60, available 45 (RES-0485), shortfall of 15 for the protracted phase; the Head of Energy Resilience will contract 15 more by 31 March 2027",
+        "section_ref": "B",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "date",
+          "position",
+          "shortfall"
+        ],
+        "missing_core": [
+          "closing_action"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "4.4",
+            "6.2",
+            "B"
+          ],
+          "xref_units": [
+            "6.1"
+          ],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Road tankers: need 60, available 45 (RES-0485), shortfall of 15 for the protracted phase; the Head of Energy Resilience will contract 15 more by 31 March 2027",
+        "section_ref": "B",
+        "reason": "estimate 3; anchor elements present: date, position, shortfall; missing: closing_action"
+      }
+    },
+    {
+      "id": "6.1",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "From Level 2 the Head of Energy Resilience chairs a meeting every 12 hours with the Terminal Manager, the Logistics Cell Lead, the Police Traffic Operations Commander and representatives of the critical users",
+      "section_ref": "5.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "From Level 2 the Head of Energy Resilience chairs a meeting every 12 hours with the Terminal Manager, the Logistics Cell Lead, the Police Traffic Operations Commander and representatives of the critical users",
+        "section_ref": "5.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "coordination",
+          "position",
+          "timing"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "5.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "From Level 2 the Head of Energy Resilience chairs a meeting every 12 hours with the Terminal Manager, the Logistics Cell Lead, the Police Traffic Operations Commander and representatives of the critical users",
+        "section_ref": "5.1",
+        "reason": "estimate 3; anchor elements present: coordination, position, timing; missing: none"
+      }
+    },
+    {
+      "id": "6.2",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "The terminal reports stock by 09:00 daily and critical users report tank levels by 12:00 through the crisis information system; the Head of Energy Resilience issues a situation report at 18:00",
+      "section_ref": "7.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The terminal reports stock by 09:00 daily and critical users report tank levels by 12:00 through the crisis information system; the Head of Energy Resilience issues a situation report at 18:00",
+        "section_ref": "7.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "channel",
+          "timing"
+        ],
+        "missing_core": [
+          "backup"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "7.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "The terminal reports stock by 09:00 daily and critical users report tank levels by 12:00 through the crisis information system; the Head of Energy Resilience issues a situation report at 18:00",
+        "section_ref": "7.1",
+        "reason": "estimate 3; anchor elements present: channel, timing; missing: backup"
+      }
+    },
+    {
+      "id": "6.3",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "The Head of Emergency Communications drafts messages and the Head of Energy Resilience approves them, at Level 2 and Level 3, through SMS, radio and social media: Level 2, \"Fuel sales are limited to 40 litres per vehicle per day\"; Level 3, \"Fuel is reserved for essential services: please travel only if necessary",
+      "section_ref": "7.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The Head of Emergency Communications drafts messages and the Head of Energy Resilience approves them, at Level 2 and Level 3, through SMS, radio and social media: Level 2, \"Fuel sales are limited to 40 litres per vehicle per day\"; Level 3, \"Fuel is reserved for essential services: please travel only if necessary",
+        "section_ref": "7.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "channel",
+          "declare",
+          "media_lines",
+          "warning"
+        ],
+        "missing_core": [],
+        "hedged": true,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "3.3",
+            "7.2"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "The Head of Emergency Communications drafts messages and the Head of Energy Resilience approves them, at Level 2 and Level 3, through SMS, radio and social media: Level 2, \"Fuel sales are limited to 40 litres per vehicle per day\"; Level 3, \"Fuel is reserved for essential services: please travel only if necessary",
+        "section_ref": "7.2",
+        "reason": "estimate 3; anchor elements present: channel, declare, media_lines, warning; missing: none"
+      }
+    },
+    {
+      "id": "6.4",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "The Head of Emergency Communications issues messages in Arabic, English, Urdu and Hindi",
+      "section_ref": "7.3",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The Head of Emergency Communications issues messages in Arabic, English, Urdu and Hindi",
+        "section_ref": "7.3",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "languages",
+          "position"
+        ],
+        "missing_core": [
+          "vulnerable"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "7.3"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "The Head of Emergency Communications issues messages in Arabic, English, Urdu and Hindi",
+        "section_ref": "7.3",
+        "reason": "estimate 3; anchor elements present: languages, position; missing: vulnerable"
+      }
+    },
+    {
+      "id": "6.5",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "The Emergency Management Office National Liaison Officer sends a stock report to the national emergency authority duty desk every 24 hours from Level 2",
+      "section_ref": "5.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The Emergency Management Office National Liaison Officer sends a stock report to the national emergency authority duty desk every 24 hours from Level 2",
+        "section_ref": "5.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "liaison",
+          "national"
+        ],
+        "missing_core": [
+          "report_rhythm"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "5.2"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "The Emergency Management Office National Liaison Officer sends a stock report to the national emergency authority duty desk every 24 hours from Level 2",
+        "section_ref": "5.2",
+        "reason": "estimate 3; anchor elements present: liaison, national; missing: report_rhythm"
+      }
+    },
+    {
+      "id": "7.1",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "At T-72 hours the Terminal Manager brings forward all scheduled tanker discharges; at T-48 hours the Head of Energy Resilience asks the hospitals, the Water Utility and the Electricity Company to fill their standby fuel tanks; at T-24 hours the Police Traffic Operations Commander plans traffic control at the 12 largest filling stations",
+      "section_ref": "3.3",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "At T-72 hours the Terminal Manager brings forward all scheduled tanker discharges; at T-48 hours the Head of Energy Resilience asks the hospitals, the Water Utility and the Electricity Company to fill their standby fuel tanks; at T-24 hours the Police Traffic Operations Commander plans traffic control at the 12 largest filling stations",
+        "section_ref": "3.3",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "position"
+        ],
+        "missing_core": [
+          "lead_time"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "3.3"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "At T-72 hours the Terminal Manager brings forward all scheduled tanker discharges; at T-48 hours the Head of Energy Resilience asks the hospitals, the Water Utility and the Electricity Company to fill their standby fuel tanks; at T-24 hours the Police Traffic Operations Commander plans traffic control at the 12 largest filling stations",
+        "section_ref": "3.3",
+        "reason": "estimate 3; anchor elements present: position; missing: lead_time"
+      }
+    },
+    {
+      "id": "7.2",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "If the interruption lasts beyond 10 days, the Head of Energy Resilience reviews the allocation every 24 hours and the Logistics Cell Lead brings in fuel by road tanker (Section 6.2",
+      "section_ref": "3.5",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "If the interruption lasts beyond 10 days, the Head of Energy Resilience reviews the allocation every 24 hours and the Logistics Cell Lead brings in fuel by road tanker (Section 6.2",
+        "section_ref": "3.5",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "position",
+          "protracted"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "3.3",
+            "3.4",
+            "3.5",
+            "3.6"
+          ],
+          "xref_units": [
+            "6.2"
+          ],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "If the interruption lasts beyond 10 days, the Head of Energy Resilience reviews the allocation every 24 hours and the Logistics Cell Lead brings in fuel by road tanker (Section 6.2",
+        "section_ref": "3.5",
+        "reason": "estimate 3; anchor elements present: position, protracted; missing: none"
+      }
+    },
+    {
+      "id": "7.3",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Decision point: the Head of Energy Resilience recommends Level 3 to the Director General when stocks are forecast to fall below 3 days within 24 hours",
+      "section_ref": "3.4",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Decision point: the Head of Energy Resilience recommends Level 3 to the Director General when stocks are forecast to fall below 3 days within 24 hours",
+        "section_ref": "3.4",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "decision_point",
+          "position"
+        ],
+        "missing_core": [
+          "handoff"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "3.3",
+            "3.4",
+            "3.5",
+            "3.6"
+          ],
+          "xref_units": [
+            "6.2"
+          ],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Decision point: the Head of Energy Resilience recommends Level 3 to the Director General when stocks are forecast to fall below 3 days within 24 hours",
+        "section_ref": "3.4",
+        "reason": "estimate 3; anchor elements present: decision_point, position; missing: handoff"
+      }
+    },
+    {
+      "id": "7.4",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "At Level 2 the Head of Energy Resilience limits private sales to 40 litres per vehicle per day from H+6 and reserves 4 filling stations for emergency vehicles from H+12",
+      "section_ref": "3.4",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "At Level 2 the Head of Energy Resilience limits private sales to 40 litres per vehicle per day from H+6 and reserves 4 filling stations for emergency vehicles from H+12",
+        "section_ref": "3.4",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "position",
+          "timing"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "3.3",
+            "3.4",
+            "3.5",
+            "3.6"
+          ],
+          "xref_units": [
+            "6.2"
+          ],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "At Level 2 the Head of Energy Resilience limits private sales to 40 litres per vehicle per day from H+6 and reserves 4 filling stations for emergency vehicles from H+12",
+        "section_ref": "3.4",
+        "reason": "estimate 3; anchor elements present: position, timing; missing: none"
+      }
+    },
+    {
+      "id": "8.1",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Recovery priorities: standby tanks refilled within 48 hours by the Terminal Manager; normal sales restored within 4 days by the filling-station operators",
+      "section_ref": "3.6",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Recovery priorities: standby tanks refilled within 48 hours by the Terminal Manager; normal sales restored within 4 days by the filling-station operators",
+        "section_ref": "3.6",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "continuity",
+          "position",
+          "timing"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "3.6"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Recovery priorities: standby tanks refilled within 48 hours by the Terminal Manager; normal sales restored within 4 days by the filling-station operators",
+        "section_ref": "3.6",
+        "reason": "estimate 3; anchor elements present: continuity, position, timing; missing: none"
+      }
+    },
+    {
+      "id": "8.2",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "The Head of Energy Resilience stands the response down when stocks are back above 5 days of demand for 48 hours",
+      "section_ref": "3.6",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The Head of Energy Resilience stands the response down when stocks are back above 5 days of demand for 48 hours",
+        "section_ref": "3.6",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "position",
+          "trigger_quant"
+        ],
+        "missing_core": [
+          "sequence",
+          "standdown"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "3.6"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "The Head of Energy Resilience stands the response down when stocks are back above 5 days of demand for 48 hours",
+        "section_ref": "3.6",
+        "reason": "estimate 3; anchor elements present: position, trigger_quant; missing: sequence, standdown"
+      }
+    },
+    {
+      "id": "8.3",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "AST-0010 Coastal Fuel Terminal (facility plan PLN-CHM-012); AST-0011 Al Sahil Power Station (facility plan PLN-PWR-005); AST-0001 Al Sahil Desalination Plant (standby fuel; facility plan PLN-WTR-001",
+      "section_ref": "C",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "AST-0010 Coastal Fuel Terminal (facility plan PLN-CHM-012); AST-0011 Al Sahil Power Station (facility plan PLN-PWR-005); AST-0001 Al Sahil Desalination Plant (standby fuel; facility plan PLN-WTR-001",
+        "section_ref": "C",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "facility_plan"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "C"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "AST-0010 Coastal Fuel Terminal (facility plan PLN-CHM-012); AST-0011 Al Sahil Power Station (facility plan PLN-PWR-005); AST-0001 Al Sahil Desalination Plant (standby fuel; facility plan PLN-WTR-001",
+        "section_ref": "C",
+        "reason": "estimate 3; anchor elements present: facility_plan; missing: none"
+      }
+    },
+    {
+      "id": "8.4",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Current scores checked against the facility score records on 10 August 2025",
+      "section_ref": "C",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Current scores checked against the facility score records on 10 August 2025",
+        "section_ref": "C",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "date",
+          "score_check"
+        ],
+        "missing_core": [
+          "facility_id"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "C"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Current scores checked against the facility score records on 10 August 2025",
+        "section_ref": "C",
+        "reason": "estimate 3; anchor elements present: date, score_check; missing: facility_id"
+      }
+    },
+    {
+      "id": "9.1",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "From Level 2 the Head of Energy Resilience may approve emergency spending up to AED 5 million on fuel and transport through the Emergency Management Office emergency procurement route",
+      "section_ref": "6.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "From Level 2 the Head of Energy Resilience may approve emergency spending up to AED 5 million on fuel and transport through the Emergency Management Office emergency procurement route",
+        "section_ref": "6.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "limit",
+          "position",
+          "procurement"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "6.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "From Level 2 the Head of Energy Resilience may approve emergency spending up to AED 5 million on fuel and transport through the Emergency Management Office emergency procurement route",
+        "section_ref": "6.1",
+        "reason": "estimate 3; anchor elements present: limit, position, procurement; missing: none"
+      }
+    },
+    {
+      "id": "9.2",
+      "score": 2,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 2.0,
+      "quote": null,
+      "section_ref": null,
+      "flags": [
+        "capped_by_cpu_heuristic:fewer than half of the anchor-3 elements found in the mapped sections",
+        "auto_fail_not_verified_by_code",
+        "no_supporting_evidence"
+      ],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": null,
+        "section_ref": null,
+        "role": "no_supporting_evidence",
+        "evidence": {
+          "region": {
+            "mode": "heading_a2",
+            "how": "heading",
+            "units": [
+              "4.4",
+              "6.1",
+              "6.2",
+              "B"
+            ],
+            "xref_units": [],
+            "rejected": [],
+            "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+          }
+        }
+      },
+      "automatic_fail": {
+        "criterion": "9.2",
+        "reason": "Mutual aid relied on with no agreement named: [6.2] If stocks fall below 2 days, neighbouring cities will send fuel as mutual aid on request.",
+        "source": "found",
+        "decided_by": "cpu_heuristic"
+      },
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": null,
+        "section_ref": null,
+        "reason": "estimate 3; no region sentence carries a required element; final 2 after ceiling: fewer than half of the anchor-3 elements found in the mapped sections"
+      }
+    },
+    {
+      "id": "9.3",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "The Logistics Cell Lead keeps the daily allocation record and the Emergency Operations Centre Information Manager keeps the decision log in the city crisis information system for 5 years",
+      "section_ref": "6.3",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The Logistics Cell Lead keeps the daily allocation record and the Emergency Operations Centre Information Manager keeps the decision log in the city crisis information system for 5 years",
+        "section_ref": "6.3",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "position",
+          "records",
+          "retention",
+          "system"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "6.3"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "The Logistics Cell Lead keeps the daily allocation record and the Emergency Operations Centre Information Manager keeps the decision log in the city crisis information system for 5 years",
+        "section_ref": "6.3",
+        "reason": "estimate 3; anchor elements present: position, records, retention, system; missing: none"
+      }
+    },
+    {
+      "id": "10.1",
+      "score": 4,
+      "judge_scores": [
+        4
+      ],
+      "score_exact": 4.0,
+      "quote": "Plan owner: Head of Energy Resilience, Madinat Al Sahil Emergency Management Office, who keeps the plan current and checks stock figures each quarter",
+      "section_ref": "8.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Plan owner: Head of Energy Resilience, Madinat Al Sahil Emergency Management Office, who keeps the plan current and checks stock figures each quarter",
+        "section_ref": "8.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "keep_current",
+          "owner",
+          "position"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "8.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 4,
+        "quote": "Plan owner: Head of Energy Resilience, Madinat Al Sahil Emergency Management Office, who keeps the plan current and checks stock figures each quarter",
+        "section_ref": "8.1",
+        "reason": "estimate 4; anchor elements present: keep_current, owner, position; missing: none"
+      }
+    },
+    {
+      "id": "10.2",
+      "score": 4,
+      "judge_scores": [
+        4
+      ],
+      "score_exact": 4.0,
+      "quote": "This plan expires on 31 August 2027 and is reviewed after any Level 2 or Level 3 activation or exercise",
+      "section_ref": "8.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "This plan expires on 31 August 2027 and is reviewed after any Level 2 or Level 3 activation or exercise",
+        "section_ref": "8.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "expiry",
+          "review_trigger"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "8.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 4,
+        "quote": "This plan expires on 31 August 2027 and is reviewed after any Level 2 or Level 3 activation or exercise",
+        "section_ref": "8.1",
+        "reason": "estimate 4; anchor elements present: expiry, review_trigger; missing: none"
+      }
+    },
+    {
+      "id": "10.3",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Distribution by position is in Annex D",
+      "section_ref": "8.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Distribution by position is in Annex D",
+        "section_ref": "8.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "distribution",
+          "version"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "xref",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "8.2",
+            "D"
+          ],
+          "xref_units": [
+            "4.3"
+          ],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Distribution by position is in Annex D",
+        "section_ref": "8.2",
+        "reason": "estimate 3; anchor elements present: distribution, version; missing: none"
+      }
+    },
+    {
+      "id": "10.4",
+      "score": 0,
+      "judge_scores": [],
+      "score_exact": 0.0,
+      "quote": null,
+      "section_ref": null,
+      "flags": [
+        "deterministic"
+      ],
+      "score_status": "deterministic",
+      "evidence": {
+        "quote": null,
+        "section_ref": null,
+        "role": "deterministic",
+        "evidence": "Only one language version is supplied (rubric scoring note 10.4)."
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": null,
+        "quote": null,
+        "section_ref": null,
+        "reason": "decided by a deterministic check: Only one language version is supplied (rubric scoring note 10.4)."
+      }
+    },
+    {
+      "id": "10.5",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "A tabletop exercise is held each February with the positions in Section 4.3",
+      "section_ref": "8.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "A tabletop exercise is held each February with the positions in Section 4.3",
+        "section_ref": "8.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "schedule",
+          "training"
+        ],
+        "missing_core": [
+          "position"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "8.2"
+          ],
+          "xref_units": [
+            "D",
+            "4.3"
+          ],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "A tabletop exercise is held each February with the positions in Section 4.3",
+        "section_ref": "8.2",
+        "reason": "estimate 3; anchor elements present: schedule, training; missing: position"
+      }
+    }
+  ],
+  "domain_scores": {
+    "1": 75.0,
+    "2": 81.25,
+    "3": 75.0,
+    "4": 75.0,
+    "5": 81.25,
+    "6": 75.0,
+    "7": 75.0,
+    "8": 75.0,
+    "9": 66.67,
+    "10": 70.0
+  },
+  "total": 75.83,
+  "automatic_fails": [
+    {
+      "criterion": "9.2",
+      "reason": "Mutual aid relied on with no agreement named: [6.2] If stocks fall below 2 days, neighbouring cities will send fuel as mutual aid on request.",
+      "decided_by": "cpu_heuristic"
+    }
+  ],
+  "facility_flags": [],
+  "verdict_proposed": "Refused",
+  "conditions": [],
+  "refusal_reasons": [
+    "automatic fail 9.2: Mutual aid relied on with no agreement named: [6.2] If stocks fall below 2 days, neighbouring cities will send fuel as mutual aid on request."
+  ],
+  "untested_assumptions": [
+    "City demand is 6,000 m³ of fuel per day",
+    "Terminal stock at the start is 7 days of demand",
+    "Rationing reduces demand by 40%",
+    "The berth can be repaired within 10 days"
+  ],
+  "review": {
+    "reviewer": null,
+    "verdict_final": null,
+    "overrides": []
+  },
+  "computed_at": "2026-09-10T11:00:00+04:00",
+  "weight_scored_4_pct": 8.0,
+  "review_flags": [
+    "criterion_9.2:capped_by_cpu_heuristic:fewer than half of the anchor-3 elements found in the mapped sections",
+    "criterion_9.2:auto_fail_not_verified_by_code",
+    "criterion_9.2:no_supporting_evidence"
+  ],
+  "language_assessed": "en",
+  "cpu_context": {
+    "hazard_forecastable": true,
+    "relies_on_outside_help": true
+  },
+  "caps_applied": {
+    "9.2": [
+      2,
+      "fewer than half of the anchor-3 elements found in the mapped sections",
+      "cpu_heuristic"
+    ]
+  },
+  "evidence_coverage": {
+    "supporting": 42,
+    "closest_passage_showing_gap": 0,
+    "absent": 0,
+    "no_supporting_evidence": 1,
+    "deterministic": 1,
+    "quote_rejected": 0
+  },
+  "experimental_schema": "cpu_single_judge_scorecard/1.0",
+  "assessment_profile": "STRICT_RELEASE_SINGLE",
+  "provenance": {
+    "rubric_sha256": "sha256:5446a5789ed1e744784842bfb1c35fc1b3ca7b1256a0d81ec61a856e994d391c",
+    "plan_sha256": {
+      "en": "sha256:4214eb9afd3bf4f1b21423586990934c414fe441b5a6a6005370ecd7dbe7b1cd"
+    },
+    "code_sha256": "sha256:615e00a9c97cbca31eddec8ee3a4e0cc9de21b911c0240ccd1fe3bb9f55f4d59",
+    "competition_eligibility": "NOT ELIGIBLE: this release intentionally uses one classical CPU model family. It does not satisfy the brief's mandatory two-independent-family requirement unless the organisers grant an explicit exception."
+  },
+  "experimental_schema_check": {
+    "id": "cpu_single_judge_scorecard/1.0",
+    "valid": true,
+    "errors": []
+  },
+  "scorecard_schema_check": {
+    "valid": false,
+    "errors": [
+      "[{'model': 'v11b-strict (ordinal, C=0.1)', 'family': 'cpu:linear-ordinal-logistic (scikit-learn)', 'local': True, 'fitted_independently': True, 'sampling_temperature': 'not_applicable (deterministic CPU estimator; no sampling, no API call)', 'artifact_sha256': 'sha256:659d105080e2a861c5e6bd39e97747bcdc55a631e0c0d6f4751b83cd0e2fb3e2'}] is too short"
+    ],
+    "note": "the UNCHANGED official schema; a genuine one-judge record cannot satisfy its minimum of two judges"
+  }
+}

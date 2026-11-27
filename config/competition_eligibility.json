@@ -1,0 +1,24 @@
+{
+ "_description": "Eligibility evidence a competition (official-scorecard) invocation needs. Each item must be 'confirmed' with a source (an organiser clarification or a document reference). Notes or unsent drafts written by the developers are NOT confirmation. Read by `pda cpu-score --competition` (refuses while any item is unconfirmed). cpu-1.1: the release intentionally uses ONE classical CPU model family; the only route to eligibility is an explicit organiser exception recorded below with its source.",
+ "one_family_exception": {
+  "status": "unconfirmed",
+  "source": null,
+  "question": "organiser exception allowing a release with ONE classical CPU model family (the brief requires at least two independent model families); not requested or granted"
+ },
+ "historical_panel_question_cpu_1_0": {
+  "note": "superseded: the cpu-1.0 question whether three classical estimators count as families; cpu-1.1 has one estimator",
+  "question": "ORGANIZER_QUESTIONS_DRAFT.md item 3 (unsent)"
+ },
+ "drafting_family_mapping": {
+  "status": "unconfirmed",
+  "source": null,
+  "question": "ORGANIZER_QUESTIONS_DRAFT.md item 2 (unsent): what family-A / family-B stand for, so the drafting family can be excluded"
+ },
+ "required_profile": "STRICT_RELEASE_PANEL",
+ "family_aliases": {
+  "_description": "Map each drafting-family label used in plans to a real developer lineage. null = unresolved: a certified competition run is refused, because an unknown drafting family cannot be excluded from judging.",
+  "family-A": null,
+  "family-B": null
+ },
+ "auto_fail_band_interpretation_note": "Resolved from source text (no organiser ruling): the official bilingual anchors label every score 0..auto_fail_max_score '(automatic fail)' for all 17 fail criteria, i.e. the anchor-1 states are the 'failure found' route of the brief's two-route sentence. See SOURCE_REQUIREMENTS.md."
+}

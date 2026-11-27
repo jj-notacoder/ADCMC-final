@@ -1,0 +1,91 @@
+# Default configuration. Relative paths are resolved from this file's directory.
+# Field descriptions: config/README.md
+
+[dataset]
+root = "../Challenge_02_Starter_Pack"
+rubric = "rubric/rubric_v1.0.json"
+schemas_dir = "schemas"
+plans = ["plans/*.json", "defects/PLN-*.json", "gold/plans/*.json"]
+plan_links = ["plan_links/plan_links.json", "defects/defect_plan_links.json", "gold/gold_plan_links.json"]
+inventory = "inventory/inventory.json"
+facilities = "data/facilities.json"
+sub_assets = "data/sub_assets.json"
+scores = "data/scores.json"
+
+[run]
+evaluation_time = "2026-09-10T11:00:00+04:00"   # pinned clock for expiry/freshness checks and computed_at
+primary_language = "en"                          # language assessed when both exist
+cache_dir = "../.cache"
+output_dir = "../results/runs"
+criterion_terms = "criterion_terms.json"
+facility_condition_criteria = ["8.4"]            # conditions that follow facility flags
+near_threshold_margin = 3
+unknown_drafting_family = "warn"                 # "warn" or "block"
+
+[retrieval]
+mode = "full"          # "full" | "bm25" | "bm25_bidir"
+top_k = 8
+top_back = 2
+
+[judging]
+panel_size = 3
+max_retries = 1
+min_quote_words = 3
+
+# Which code facts each criterion's judges see (keys produced by pda.pipeline.format_facts).
+[facts]
+"4.5" = ["inventory"]
+"5.1" = ["inventory"]
+"5.2" = ["inventory"]
+"5.3" = ["inventory"]
+"5.4" = ["inventory"]
+"8.3" = ["relied_on"]
+"8.4" = ["relied_on"]
+"9.2" = ["outside_help"]
+"10.1" = ["plan_fields"]
+"10.2" = ["plan_fields"]
+"10.3" = ["layout"]
+"10.4" = ["bilingual"]
+
+# Judges, in preference order. A model is swapped by editing this list only.
+# family = developer/lineage; two models of one family count once.
+[[judges]]
+name = "claude"
+provider = "anthropic"
+model = "claude-opus-5-5"
+family = "anthropic-claude"
+effort = "low"
+max_tokens = 4000
+licence = "Anthropic commercial terms (API)"
+
+[[judges]]
+name = "qwen-local"
+provider = "openai_compatible"
+base_url = "http://localhost:1234/v1"
+model = "qwen3.5-9b"
+family = "alibaba-qwen"
+local = true
+max_tokens = 1500
+timeout_s = 900
+licence = "Apache-2.0"
+
+[[judges]]
+name = "minicpm-local"
+provider = "openai_compatible"
+base_url = "http://localhost:1234/v1"
+model = "claude-fable-5.1-thinking-agentic"
+family = "openbmb-minicpm"
+local = true
+max_tokens = 1500
+timeout_s = 900
+licence = "MiniCPM model licence (check before government use)"
+
+# CPU engine (deterministic NLP + conventional ML; no model calls). See config/README.md.
+[cpu]
+criterion_facets = "criterion_facets.json"   # facet spec per criterion (from rubric anchors)
+feature_cache_dir = "../.cache/features"  # cached feature rows (content-addressed)
+artifact_dir = "../model"                   # trained model + manifest
+output_dir = "../results/assessments"       # assessments of new plans
+selected = "v12-strict"                    # the submitted scoring model (ordinal logistic regression); every command uses it
+auto_fail_policy = "apply"                   # "apply" or "flag" (predicted low marks propose fails or only flag them)
+region_mode = "heading"                      # "heading" | "heading_noxref" | "full"

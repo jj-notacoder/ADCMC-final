@@ -1,0 +1,847 @@
+{
+ "_description": "Search terms per criterion for the mapping step (retrieval boost) and the absence fallback search. A criterion is declared absent (deterministic 0, no model call) only if NONE of its terms occurs anywhere in the plan's sections, annexes or headings. Terms are matched as substrings of normalised text (lower case, NFKC), so 'declar' matches 'declared' and 'declaration'. Keep lists broad: a missing term can only cause a model call, an over-narrow list can cause a false absence. 'en' and 'ar' are used for plans in that language.",
+ "1.1": {
+  "en": [
+   "legal",
+   "law",
+   "regulation",
+   "decree",
+   "article",
+   "power",
+   "authority",
+   "issued under",
+   "statut",
+   "mandate"
+  ],
+  "ar": [
+   "قانون",
+   "لائحة",
+   "مرسوم",
+   "المادة",
+   "صلاحي",
+   "أساس قانوني",
+   "تشريع"
+  ]
+ },
+ "1.2": {
+  "en": [
+   "standard",
+   "edition",
+   "binds",
+   "complian",
+   "guideline"
+  ],
+  "ar": [
+   "معيار",
+   "المعيار",
+   "إصدار",
+   "ملزم",
+   "امتثال"
+  ]
+ },
+ "1.3": {
+  "en": [
+   "delegat",
+   "powers",
+   "authority",
+   "on activation",
+   "incident command"
+  ],
+  "ar": [
+   "تفويض",
+   "تفوض",
+   "صلاحي",
+   "عند التفعيل"
+  ]
+ },
+ "1.4": {
+  "en": [
+   "scope",
+   "hazard",
+   "area",
+   "population",
+   "time frame",
+   "district",
+   "km",
+   "resident"
+  ],
+  "ar": [
+   "نطاق",
+   "خطر",
+   "المنطقة",
+   "السكان",
+   "الإطار الزمني",
+   "حي",
+   "كم"
+  ]
+ },
+ "1.5": {
+  "en": [
+   "assum",
+   "planning basis",
+   "expected",
+   "presum"
+  ],
+  "ar": [
+   "افتراض",
+   "فرضي",
+   "يفترض"
+  ]
+ },
+ "2.1": {
+  "en": [
+   "risk",
+   "scenario",
+   "register",
+   "rsk-",
+   "hazard"
+  ],
+  "ar": [
+   "خطر",
+   "سيناريو",
+   "سجل المخاطر",
+   "rsk-"
+  ]
+ },
+ "2.2": {
+  "en": [
+   "phase",
+   "stage",
+   "unfold",
+   "duration",
+   "transition",
+   "hours",
+   "days"
+  ],
+  "ar": [
+   "مرحلة",
+   "المرحلة",
+   "مدة",
+   "انتقال",
+   "ساعات",
+   "أيام"
+  ]
+ },
+ "2.3": {
+  "en": [
+   "rated",
+   "rating",
+   "severity",
+   "tolerab",
+   "tolerance",
+   "high",
+   "maximum outage",
+   "interruption"
+  ],
+  "ar": [
+   "تصنيف",
+   "شدة",
+   "مقبول",
+   "تحمل",
+   "انقطاع"
+  ]
+ },
+ "2.4": {
+  "en": [
+   "knock-on",
+   "compound",
+   "cascad",
+   "secondary",
+   "concurrent",
+   "dependen",
+   "follow-on",
+   "protect",
+   "threat",
+   "affect",
+   "impact",
+   "risk to",
+   "also",
+   "intake",
+   "knock"
+  ],
+  "ar": [
+   "متتالي",
+   "مركب",
+   "ثانوي",
+   "متزامن",
+   "اعتماد",
+   "تبعات",
+   "حماية",
+   "تهديد",
+   "يؤثر",
+   "تأثير"
+  ]
+ },
+ "3.1": {
+  "en": [
+   "level",
+   "activation",
+   "activate",
+   "alert",
+   "stage"
+  ],
+  "ar": [
+   "مستوى",
+   "المستوى",
+   "تفعيل",
+   "إنذار"
+  ]
+ },
+ "3.2": {
+  "en": [
+   "trigger",
+   "threshold",
+   "when",
+   "exceed",
+   "falls below",
+   "declared when",
+   "level"
+  ],
+  "ar": [
+   "محفز",
+   "عتبة",
+   "عندما",
+   "تجاوز",
+   "انخفض",
+   "مستوى"
+  ]
+ },
+ "3.3": {
+  "en": [
+   "declar",
+   "level",
+   "announce",
+   "decides",
+   "activat"
+  ],
+  "ar": [
+   "يعلن",
+   "إعلان",
+   "الإعلان",
+   "مستوى",
+   "يقرر",
+   "تفعيل"
+  ]
+ },
+ "3.4": {
+  "en": [
+   "communicat",
+   "notif",
+   "inform",
+   "passed to",
+   "declaration",
+   "alert",
+   "message"
+  ],
+  "ar": [
+   "إبلاغ",
+   "يبلغ",
+   "إخطار",
+   "إعلام",
+   "الإعلان",
+   "رسالة"
+  ]
+ },
+ "3.5": {
+  "en": [
+   "national",
+   "escalat",
+   "federal",
+   "notif"
+  ],
+  "ar": [
+   "وطني",
+   "الوطنية",
+   "تصعيد",
+   "اتحادي",
+   "إخطار"
+  ]
+ },
+ "4.1": {
+  "en": [
+   "lead",
+   "leads",
+   "in charge",
+   "responsib",
+   "command"
+  ],
+  "ar": [
+   "الجهة الرئيسية",
+   "يقود",
+   "قيادة",
+   "مسؤول",
+   "رئيسي"
+  ]
+ },
+ "4.2": {
+  "en": [
+   "support",
+   "entit",
+   "task",
+   "agency",
+   "partner"
+  ],
+  "ar": [
+   "دعم",
+   "الجهات",
+   "مهام",
+   "جهة",
+   "شريك"
+  ]
+ },
+ "4.3": {
+  "en": [
+   "role",
+   "position",
+   "manager",
+   "officer",
+   "director",
+   "commander",
+   "head of",
+   "lead"
+  ],
+  "ar": [
+   "دور",
+   "منصب",
+   "مدير",
+   "مسؤول",
+   "قائد",
+   "رئيس"
+  ]
+ },
+ "4.4": {
+  "en": [
+   "deputy",
+   "alternate",
+   "delegate",
+   "backup",
+   "stand-in",
+   "on-call"
+  ],
+  "ar": [
+   "نائب",
+   "بديل",
+   "مناوب",
+   "احتياطي"
+  ]
+ },
+ "4.5": {
+  "en": [
+   "commit",
+   "resource",
+   "authori",
+   "approve",
+   "release",
+   "limit"
+  ],
+  "ar": [
+   "تخصيص",
+   "الموارد",
+   "صلاحية",
+   "يعتمد",
+   "حد"
+  ]
+ },
+ "5.1": {
+  "en": [
+   "res-",
+   "inventory",
+   "resource",
+   "record"
+  ],
+  "ar": [
+   "res-",
+   "سجل الموارد",
+   "موارد",
+   "قيد"
+  ]
+ },
+ "5.2": {
+  "en": [
+   "need",
+   "available",
+   "shortfall",
+   "missing",
+   "required",
+   "gap",
+   "resource",
+   "quantit"
+  ],
+  "ar": [
+   "حاجة",
+   "متاح",
+   "نقص",
+   "مطلوب",
+   "فجوة",
+   "موارد",
+   "كمية"
+  ]
+ },
+ "5.3": {
+  "en": [
+   "shortfall",
+   "gap",
+   "deficit",
+   "short",
+   "need",
+   "available",
+   "need "
+  ],
+  "ar": [
+   "نقص",
+   "عجز",
+   "فجوة",
+   "حاجة",
+   "متاح"
+  ]
+ },
+ "5.4": {
+  "en": [
+   "shortfall",
+   "close",
+   "address",
+   "procure",
+   "gap",
+   "short",
+   "more tankers",
+   "request",
+   "hire",
+   "owner",
+   "date"
+  ],
+  "ar": [
+   "نقص",
+   "سد",
+   "معالجة",
+   "شراء",
+   "فجوة",
+   "طلب",
+   "استئجار"
+  ]
+ },
+ "6.1": {
+  "en": [
+   "coordinat",
+   "meeting",
+   "forum",
+   "operations centre",
+   "operations center",
+   "cell",
+   "liaison"
+  ],
+  "ar": [
+   "تنسيق",
+   "اجتماع",
+   "مركز العمليات",
+   "خلية",
+   "ارتباط"
+  ]
+ },
+ "6.2": {
+  "en": [
+   "communicat",
+   "report",
+   "radio",
+   "channel",
+   "information",
+   "situation report",
+   "phone"
+  ],
+  "ar": [
+   "اتصال",
+   "اتصالات",
+   "تقرير",
+   "لاسلكي",
+   "قناة",
+   "معلومات",
+   "هاتف"
+  ]
+ },
+ "6.3": {
+  "en": [
+   "public",
+   "warning",
+   "media",
+   "message",
+   "alert",
+   "sms",
+   "press"
+  ],
+  "ar": [
+   "الجمهور",
+   "تحذير",
+   "إنذار",
+   "الإعلام",
+   "رسائل",
+   "رسالة"
+  ]
+ },
+ "6.4": {
+  "en": [
+   "vulnerab",
+   "elderly",
+   "disab",
+   "language",
+   "english",
+   "urdu",
+   "arabic",
+   "translat",
+   "children",
+   "non-arabic"
+  ],
+  "ar": [
+   "الفئات الضعيفة",
+   "ضعيف",
+   "كبار السن",
+   "إعاقة",
+   "لغة",
+   "اللغة",
+   "ترجم",
+   "أطفال"
+  ]
+ },
+ "6.5": {
+  "en": [
+   "national",
+   "authority",
+   "liaison",
+   "ncema",
+   "national emergency"
+  ],
+  "ar": [
+   "وطني",
+   "الوطنية",
+   "الهيئة",
+   "ارتباط",
+   "ضابط الارتباط"
+  ]
+ },
+ "7.1": {
+  "en": [
+   "pre-impact",
+   "forecast",
+   "warning",
+   "prepar",
+   "before",
+   "watch",
+   "alarm",
+   "first report",
+   "lead time",
+   "advance"
+  ],
+  "ar": [
+   "قبل",
+   "توقع",
+   "تنبؤ",
+   "إنذار",
+   "استعداد",
+   "تحضير",
+   "مراقبة",
+   "بلاغ"
+  ]
+ },
+ "7.2": {
+  "en": [
+   "phase",
+   "action",
+   "protract",
+   "recovery",
+   "response"
+  ],
+  "ar": [
+   "مرحلة",
+   "إجراء",
+   "مطول",
+   "ممتد",
+   "التعافي",
+   "استجابة"
+  ]
+ },
+ "7.3": {
+  "en": [
+   "decision",
+   "hand-off",
+   "handoff",
+   "hand over",
+   "handover",
+   "hands",
+   "decides",
+   "orders"
+  ],
+  "ar": [
+   "قرار",
+   "تسليم",
+   "يسلم",
+   "يقرر",
+   "يأمر"
+  ]
+ },
+ "7.4": {
+  "en": [
+   "h+",
+   "d+",
+   "within",
+   "hour",
+   "minute",
+   "day",
+   "sequence",
+   "then",
+   "by ",
+   "hours"
+  ],
+  "ar": [
+   "س+",
+   "ي+",
+   "خلال",
+   "ساعة",
+   "دقيقة",
+   "يوم",
+   "تسلسل",
+   "دقائق"
+  ]
+ },
+ "8.1": {
+  "en": [
+   "continuity",
+   "recovery",
+   "restor",
+   "critical service",
+   "resum",
+   "service",
+   "normal",
+   "resume",
+   "reopen"
+  ],
+  "ar": [
+   "استمرارية",
+   "التعافي",
+   "استعادة",
+   "الخدمات الحيوية",
+   "استئناف",
+   "خدمة",
+   "الوضع الطبيعي",
+   "إعادة فتح"
+  ]
+ },
+ "8.2": {
+  "en": [
+   "stand-down",
+   "stand down",
+   "stands down",
+   "demobil",
+   "deactivat",
+   "release",
+   "return to normal",
+   "close"
+  ],
+  "ar": [
+   "إنهاء",
+   "تسريح",
+   "إلغاء التفعيل",
+   "العودة إلى الوضع",
+   "إغلاق"
+  ]
+ },
+ "8.3": {
+  "en": [
+   "facility plan",
+   "continuity plan",
+   "own plan",
+   "site plan",
+   "operator plan",
+   "plan id",
+   "pln-",
+   "emergency plan",
+   "its own",
+   "own emergency",
+   "procedure",
+   "relies on",
+   "rely on",
+   " plan "
+  ],
+  "ar": [
+   "خطة المنشأة",
+   "خطة استمرارية",
+   "خطتها",
+   "pln-",
+   "خطة طوارئ",
+   "إجراءات",
+   "تعتمد على",
+   " خطة "
+  ]
+ },
+ "8.4": {
+  "en": [
+   "ast-",
+   "facilit",
+   "relied",
+   "plant",
+   "hospital",
+   "substation",
+   "station",
+   "score"
+  ],
+  "ar": [
+   "ast-",
+   "منشأ",
+   "يعتمد",
+   "محطة",
+   "مستشفى",
+   "درجة"
+  ]
+ },
+ "9.1": {
+  "en": [
+   "spend",
+   "procure",
+   "financ",
+   "budget",
+   "aed",
+   "funding",
+   "tender",
+   "cost"
+  ],
+  "ar": [
+   "إنفاق",
+   "شراء",
+   "مشتريات",
+   "تمويل",
+   "ميزانية",
+   "درهم",
+   "مناقصة"
+  ]
+ },
+ "9.2": {
+  "en": [
+   "agreement",
+   "mutual aid",
+   "mutual-aid",
+   "supplier",
+   "contract",
+   "memorandum",
+   "mou",
+   "sup-",
+   "maa-",
+   "arrangement",
+   "compan",
+   "private",
+   "provided by",
+   "hire",
+   "neighbouring",
+   "external"
+  ],
+  "ar": [
+   "اتفاقية",
+   "اتفاق",
+   "مساعدة متبادلة",
+   "مورد",
+   "عقد",
+   "مذكرة",
+   "sup-",
+   "maa-",
+   "ترتيب",
+   "شركة",
+   "خاص",
+   "مقدمة من",
+   "استئجار",
+   "مجاورة"
+  ]
+ },
+ "9.3": {
+  "en": [
+   "record",
+   "log",
+   "document",
+   "retain",
+   "archive"
+  ],
+  "ar": [
+   "سجل",
+   "سجلات",
+   "توثيق",
+   "حفظ",
+   "أرشيف"
+  ]
+ },
+ "10.1": {
+  "en": [
+   "owner",
+   "ownership",
+   "responsible for the plan",
+   "custodian"
+  ],
+  "ar": [
+   "مالك",
+   "ملكية",
+   "مسؤول عن الخطة"
+  ]
+ },
+ "10.2": {
+  "en": [
+   "expir",
+   "review",
+   "valid until",
+   "revis"
+  ],
+  "ar": [
+   "تنتهي",
+   "انتهاء",
+   "مراجعة",
+   "سارية حتى",
+   "تحديث"
+  ]
+ },
+ "10.3": {
+  "en": [
+   "distribution",
+   "version",
+   "copies",
+   "history",
+   "amendment"
+  ],
+  "ar": [
+   "توزيع",
+   "إصدار",
+   "نسخ",
+   "سجل التعديلات",
+   "تعديل"
+  ]
+ },
+ "10.4": {
+  "en": [
+   "arabic",
+   "english",
+   "language",
+   "authoritative",
+   "version",
+   "translat"
+  ],
+  "ar": [
+   "العربية",
+   "الإنجليزية",
+   "لغة",
+   "المعتمدة",
+   "نسخة",
+   "ترجمة"
+  ]
+ },
+ "10.5": {
+  "en": [
+   "exercise",
+   "drill",
+   "tabletop",
+   "rehears",
+   "train",
+   "exercis",
+   "practi"
+  ],
+  "ar": [
+   "تمرين",
+   "تدريب",
+   "محاكاة",
+   "مكتبي",
+   "تدرب",
+   "مران"
+  ]
+ }
+}

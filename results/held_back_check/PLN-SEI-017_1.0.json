@@ -1,0 +1,2211 @@
+{
+  "assessment_type": "cpu_experimental",
+  "official_scorecard": false,
+  "competition_panel_compliance": "NOT ELIGIBLE: this release intentionally uses one classical CPU model family. It does not satisfy the brief's mandatory two-independent-family requirement unless the organisers grant an explicit exception.",
+  "plan_id": "PLN-SEI-017",
+  "plan_version": "1.0",
+  "rubric_version": "1.0",
+  "run_id": "CPU-659d105080e2-PLN-SEI-017",
+  "judges": [
+    {
+      "model": "v11b-strict (ordinal, C=0.1)",
+      "family": "cpu:linear-ordinal-logistic (scikit-learn)",
+      "local": true,
+      "fitted_independently": true,
+      "sampling_temperature": "not_applicable (deterministic CPU estimator; no sampling, no API call)",
+      "artifact_sha256": "sha256:659d105080e2a861c5e6bd39e97747bcdc55a631e0c0d6f4751b83cd0e2fb3e2"
+    }
+  ],
+  "estimator": {
+    "method": "cpu: deterministic checks + evidence facets + ordinal",
+    "configuration": "v11b-strict",
+    "engine": "cpu-1.1",
+    "feature_version": "feat-11",
+    "evidence_version": "ev-9",
+    "artifact_sha256": "sha256:659d105080e2a861c5e6bd39e97747bcdc55a631e0c0d6f4751b83cd0e2fb3e2",
+    "training_groups": [
+      "PLN-AIR-014",
+      "PLN-FLD-011",
+      "PLN-FOG-019",
+      "PLN-OIL-020",
+      "PLN-PRT-013",
+      "PLN-SND-021",
+      "PLN-WTR-001"
+    ],
+    "excluded_groups": [],
+    "family": null,
+    "local": true,
+    "uncertainty": "raw class probabilities are not calibrated confidence; development grouped-CV metrics are in EXPERIMENTS.md"
+  },
+  "criteria": [
+    {
+      "id": "1.1",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": "The plan is issued under Madinat Al Sahil Emergency Management Regulation No. 4 of 2022",
+      "section_ref": "1.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The plan is issued under Madinat Al Sahil Emergency Management Regulation No. 4 of 2022",
+        "section_ref": "1.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "legal"
+        ],
+        "missing_core": [
+          "organisation"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "1.2"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": "The plan is issued under Madinat Al Sahil Emergency Management Regulation No. 4 of 2022",
+        "section_ref": "1.2",
+        "reason": "estimate 2; anchor elements present: legal; missing: organisation"
+      }
+    },
+    {
+      "id": "1.2",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": "Entities follow national standards",
+      "section_ref": "1.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Entities follow national standards",
+        "section_ref": "1.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "standard"
+        ],
+        "missing_core": [
+          "binds",
+          "edition"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "1.2"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": "Entities follow national standards",
+        "section_ref": "1.2",
+        "reason": "estimate 2; anchor elements present: standard; missing: binds, edition"
+      }
+    },
+    {
+      "id": "1.3",
+      "score": 1,
+      "judge_scores": [
+        1
+      ],
+      "score_exact": 1.0,
+      "quote": "Powers may be delegated during the response",
+      "section_ref": "1.2",
+      "flags": [
+        "closest_passage_showing_gap"
+      ],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Powers may be delegated during the response",
+        "section_ref": "1.2",
+        "role": "closest_passage_showing_gap",
+        "quote_check": "ok",
+        "supports": [
+          "delegate"
+        ],
+        "missing_core": [
+          "level",
+          "position"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "1.2"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 1,
+        "quote": "Powers may be delegated during the response",
+        "section_ref": "1.2",
+        "reason": "estimate 1; anchor elements present: delegate; missing: level, position"
+      }
+    },
+    {
+      "id": "1.4",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": "It applies to the whole city area and its residents",
+      "section_ref": "1.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "It applies to the whole city area and its residents",
+        "section_ref": "1.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "area",
+          "population"
+        ],
+        "missing_core": [
+          "quantity",
+          "time_frame"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "1.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": "It applies to the whole city area and its residents",
+        "section_ref": "1.1",
+        "reason": "estimate 2; anchor elements present: area, population; missing: quantity, time_frame"
+      }
+    },
+    {
+      "id": "1.5",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": "It is assumed that buildings in the older districts may be damaged and that roads may be blocked by debris",
+      "section_ref": "1.3",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "It is assumed that buildings in the older districts may be damaged and that roads may be blocked by debris",
+        "section_ref": "1.3",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "assumption"
+        ],
+        "missing_core": [
+          "quantity"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "1.3"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": "It is assumed that buildings in the older districts may be damaged and that roads may be blocked by debris",
+        "section_ref": "1.3",
+        "reason": "estimate 2; anchor elements present: assumption; missing: quantity"
+      }
+    },
+    {
+      "id": "2.1",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": null,
+      "section_ref": null,
+      "flags": [
+        "no_supporting_evidence"
+      ],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": null,
+        "section_ref": null,
+        "role": "no_supporting_evidence",
+        "evidence": {
+          "region": {
+            "mode": "heading_a2",
+            "how": "heading",
+            "units": [
+              "1.1"
+            ],
+            "xref_units": [],
+            "rejected": [],
+            "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+          }
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": null,
+        "section_ref": null,
+        "reason": "estimate 2; no region sentence carries a required element"
+      }
+    },
+    {
+      "id": "2.2",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": null,
+      "section_ref": null,
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": null,
+        "section_ref": null,
+        "role": "absent",
+        "evidence": {
+          "searched_terms": "criterion_terms.json",
+          "hits": []
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": null,
+        "section_ref": null,
+        "reason": "estimate 2; nothing found by the broad search"
+      }
+    },
+    {
+      "id": "2.3",
+      "score": 1,
+      "judge_scores": [
+        1
+      ],
+      "score_exact": 1.0,
+      "quote": null,
+      "section_ref": null,
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": null,
+        "section_ref": null,
+        "role": "absent",
+        "evidence": {
+          "searched_terms": "criterion_terms.json",
+          "hits": []
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 1,
+        "quote": null,
+        "section_ref": null,
+        "reason": "estimate 1; nothing found by the broad search"
+      }
+    },
+    {
+      "id": "2.4",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": null,
+      "section_ref": null,
+      "flags": [
+        "no_supporting_evidence"
+      ],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": null,
+        "section_ref": null,
+        "role": "no_supporting_evidence",
+        "evidence": {
+          "region": {
+            "mode": "heading_a2",
+            "how": "heading",
+            "units": [
+              "1.1"
+            ],
+            "xref_units": [],
+            "rejected": [],
+            "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+          }
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": null,
+        "section_ref": null,
+        "reason": "estimate 2; no region sentence carries a required element"
+      }
+    },
+    {
+      "id": "3.1",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": "Level 1 is declared when an earthquake is felt in the city",
+      "section_ref": "3.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Level 1 is declared when an earthquake is felt in the city",
+        "section_ref": "3.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "level"
+        ],
+        "missing_core": [
+          "activates"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "3.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": "Level 1 is declared when an earthquake is felt in the city",
+        "section_ref": "3.1",
+        "reason": "estimate 2; anchor elements present: level; missing: activates"
+      }
+    },
+    {
+      "id": "3.2",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": "Level 1 is declared when an earthquake is felt in the city",
+      "section_ref": "3.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Level 1 is declared when an earthquake is felt in the city",
+        "section_ref": "3.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "level"
+        ],
+        "missing_core": [
+          "trigger_quant"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "3.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": "Level 1 is declared when an earthquake is felt in the city",
+        "section_ref": "3.1",
+        "reason": "estimate 2; anchor elements present: level; missing: trigger_quant"
+      }
+    },
+    {
+      "id": "3.3",
+      "score": 1,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 1.0,
+      "quote": "Level 1 is declared when an earthquake is felt in the city",
+      "section_ref": "3.1",
+      "flags": [
+        "capped_by_cpu_heuristic:anchor-defining element absent from the mapped sections",
+        "closest_passage_showing_gap"
+      ],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Level 1 is declared when an earthquake is felt in the city",
+        "section_ref": "3.1",
+        "role": "closest_passage_showing_gap",
+        "quote_check": "ok",
+        "supports": [
+          "declare",
+          "level"
+        ],
+        "missing_core": [
+          "position"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "3.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": "Level 1 is declared when an earthquake is felt in the city",
+        "section_ref": "3.1",
+        "reason": "estimate 2; anchor elements present: declare, level; missing: position; final 1 after ceiling: anchor-defining element absent from the mapped sections"
+      }
+    },
+    {
+      "id": "3.4",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": "Communications use the emergency radio network and phones",
+      "section_ref": "7",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Communications use the emergency radio network and phones",
+        "section_ref": "7",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "channel"
+        ],
+        "missing_core": [
+          "recipients",
+          "timing"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "3.1",
+            "7"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": "Communications use the emergency radio network and phones",
+        "section_ref": "7",
+        "reason": "estimate 2; anchor elements present: channel; missing: recipients, timing"
+      }
+    },
+    {
+      "id": "3.5",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": "Escalation to the national level takes place when the city cannot cope",
+      "section_ref": "3.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Escalation to the national level takes place when the city cannot cope",
+        "section_ref": "3.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "national"
+        ],
+        "missing_core": [
+          "position",
+          "trigger_quant"
+        ],
+        "hedged": false,
+        "negated": true,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "3.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": "Escalation to the national level takes place when the city cannot cope",
+        "section_ref": "3.1",
+        "reason": "estimate 2; anchor elements present: national; missing: position, trigger_quant"
+      }
+    },
+    {
+      "id": "4.1",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": "The Emergency Management Office leads the response",
+      "section_ref": "4",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The Emergency Management Office leads the response",
+        "section_ref": "4",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "lead"
+        ],
+        "missing_core": [
+          "position"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "bm25",
+          "units": [
+            "1.2",
+            "4",
+            "7"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": "The Emergency Management Office leads the response",
+        "section_ref": "4",
+        "reason": "estimate 2; anchor elements present: lead; missing: position"
+      }
+    },
+    {
+      "id": "4.2",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": "Civil Defence has search and rescue teams (RES-0466), and the hospitals have ambulances",
+      "section_ref": "6",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Civil Defence has search and rescue teams (RES-0466), and the hospitals have ambulances",
+        "section_ref": "6",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "organisation"
+        ],
+        "missing_core": [
+          "timing"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "bm25",
+          "units": [
+            "6",
+            "1.2",
+            "3.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": "Civil Defence has search and rescue teams (RES-0466), and the hospitals have ambulances",
+        "section_ref": "6",
+        "reason": "estimate 2; anchor elements present: organisation; missing: timing"
+      }
+    },
+    {
+      "id": "4.3",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": "The head of each entity, or their delegate, directs its staff, and resources will be committed as required",
+      "section_ref": "4",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The head of each entity, or their delegate, directs its staff, and resources will be committed as required",
+        "section_ref": "4",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "position"
+        ],
+        "missing_core": [],
+        "hedged": true,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "4"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": "The head of each entity, or their delegate, directs its staff, and resources will be committed as required",
+        "section_ref": "4",
+        "reason": "estimate 2; anchor elements present: position; missing: none"
+      }
+    },
+    {
+      "id": "4.4",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": "The head of each entity, or their delegate, directs its staff, and resources will be committed as required",
+      "section_ref": "4",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The head of each entity, or their delegate, directs its staff, and resources will be committed as required",
+        "section_ref": "4",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "position"
+        ],
+        "missing_core": [
+          "alternate"
+        ],
+        "hedged": true,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "bm25",
+          "units": [
+            "1.2",
+            "4",
+            "3.3"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": "The head of each entity, or their delegate, directs its staff, and resources will be committed as required",
+        "section_ref": "4",
+        "reason": "estimate 2; anchor elements present: position; missing: alternate"
+      }
+    },
+    {
+      "id": "4.5",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": null,
+      "section_ref": null,
+      "flags": [
+        "no_supporting_evidence"
+      ],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": null,
+        "section_ref": null,
+        "role": "no_supporting_evidence",
+        "evidence": {
+          "region": {
+            "mode": "heading_a2",
+            "how": "heading",
+            "units": [
+              "B"
+            ],
+            "xref_units": [],
+            "rejected": [],
+            "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+          }
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": null,
+        "section_ref": null,
+        "reason": "estimate 2; no region sentence carries a required element"
+      }
+    },
+    {
+      "id": "5.1",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": "Civil Defence has search and rescue teams (RES-0466), and the hospitals have ambulances",
+      "section_ref": "6",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Civil Defence has search and rescue teams (RES-0466), and the hospitals have ambulances",
+        "section_ref": "6",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "resource_ref",
+          "resource_ref"
+        ],
+        "missing_core": [
+          "quantity"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "6",
+            "B"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": "Civil Defence has search and rescue teams (RES-0466), and the hospitals have ambulances",
+        "section_ref": "6",
+        "reason": "estimate 2; anchor elements present: resource_ref, resource_ref; missing: quantity"
+      }
+    },
+    {
+      "id": "5.2",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": null,
+      "section_ref": null,
+      "flags": [
+        "no_supporting_evidence"
+      ],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": null,
+        "section_ref": null,
+        "role": "no_supporting_evidence",
+        "evidence": {
+          "region": {
+            "mode": "heading_a2",
+            "how": "heading",
+            "units": [
+              "6",
+              "B"
+            ],
+            "xref_units": [],
+            "rejected": [],
+            "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+          }
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": null,
+        "section_ref": null,
+        "reason": "estimate 2; no region sentence carries a required element"
+      }
+    },
+    {
+      "id": "5.3",
+      "score": 1,
+      "judge_scores": [
+        1
+      ],
+      "score_exact": 1.0,
+      "quote": null,
+      "section_ref": null,
+      "flags": [
+        "no_supporting_evidence"
+      ],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": null,
+        "section_ref": null,
+        "role": "no_supporting_evidence",
+        "evidence": {
+          "region": {
+            "mode": "heading_a2",
+            "how": "heading",
+            "units": [
+              "6",
+              "B"
+            ],
+            "xref_units": [],
+            "rejected": [],
+            "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+          }
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 1,
+        "quote": null,
+        "section_ref": null,
+        "reason": "estimate 1; no region sentence carries a required element"
+      }
+    },
+    {
+      "id": "5.4",
+      "score": 1,
+      "judge_scores": [
+        1
+      ],
+      "score_exact": 1.0,
+      "quote": null,
+      "section_ref": null,
+      "flags": [
+        "no_supporting_evidence"
+      ],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": null,
+        "section_ref": null,
+        "role": "no_supporting_evidence",
+        "evidence": {
+          "region": {
+            "mode": "heading_a2",
+            "how": "heading",
+            "units": [
+              "6",
+              "B"
+            ],
+            "xref_units": [],
+            "rejected": [],
+            "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+          }
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 1,
+        "quote": null,
+        "section_ref": null,
+        "reason": "estimate 1; no region sentence carries a required element"
+      }
+    },
+    {
+      "id": "6.1",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": "Entities coordinate through the Emergency Operations Centre",
+      "section_ref": "5",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Entities coordinate through the Emergency Operations Centre",
+        "section_ref": "5",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "coordination"
+        ],
+        "missing_core": [
+          "position",
+          "timing"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "5"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": "Entities coordinate through the Emergency Operations Centre",
+        "section_ref": "5",
+        "reason": "estimate 2; anchor elements present: coordination; missing: position, timing"
+      }
+    },
+    {
+      "id": "6.2",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": "Communications use the emergency radio network and phones",
+      "section_ref": "7",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Communications use the emergency radio network and phones",
+        "section_ref": "7",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "channel"
+        ],
+        "missing_core": [
+          "backup",
+          "timing"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "7"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": "Communications use the emergency radio network and phones",
+        "section_ref": "7",
+        "reason": "estimate 2; anchor elements present: channel; missing: backup, timing"
+      }
+    },
+    {
+      "id": "6.3",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": "Communications use the emergency radio network and phones",
+      "section_ref": "7",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Communications use the emergency radio network and phones",
+        "section_ref": "7",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "channel"
+        ],
+        "missing_core": [
+          "declare",
+          "media_lines",
+          "warning"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "bm25",
+          "units": [
+            "7",
+            "1.2",
+            "8"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": "Communications use the emergency radio network and phones",
+        "section_ref": "7",
+        "reason": "estimate 2; anchor elements present: channel; missing: declare, media_lines, warning"
+      }
+    },
+    {
+      "id": "6.4",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": "Vulnerable people will be given help",
+      "section_ref": "7",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Vulnerable people will be given help",
+        "section_ref": "7",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "vulnerable"
+        ],
+        "missing_core": [
+          "languages",
+          "position"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "bm25",
+          "units": [
+            "7",
+            "6",
+            "A"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": "Vulnerable people will be given help",
+        "section_ref": "7",
+        "reason": "estimate 2; anchor elements present: vulnerable; missing: languages, position"
+      }
+    },
+    {
+      "id": "6.5",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": "Entities follow national standards",
+      "section_ref": "1.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Entities follow national standards",
+        "section_ref": "1.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "national"
+        ],
+        "missing_core": [
+          "liaison",
+          "report_rhythm"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "bm25",
+          "units": [
+            "5",
+            "A",
+            "1.2"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": "Entities follow national standards",
+        "section_ref": "1.2",
+        "reason": "estimate 2; anchor elements present: national; missing: liaison, report_rhythm"
+      }
+    },
+    {
+      "id": "7.1",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": "Owner: Head of Emergency Planning, Madinat Al Sahil Emergency Management Office",
+      "section_ref": "8",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Owner: Head of Emergency Planning, Madinat Al Sahil Emergency Management Office",
+        "section_ref": "8",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "position"
+        ],
+        "missing_core": [
+          "lead_time"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "bm25",
+          "units": [
+            "3.2",
+            "8",
+            "C"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": "Owner: Head of Emergency Planning, Madinat Al Sahil Emergency Management Office",
+        "section_ref": "8",
+        "reason": "estimate 2; anchor elements present: position; missing: lead_time"
+      }
+    },
+    {
+      "id": "7.2",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": "Owner: Head of Emergency Planning, Madinat Al Sahil Emergency Management Office",
+      "section_ref": "8",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Owner: Head of Emergency Planning, Madinat Al Sahil Emergency Management Office",
+        "section_ref": "8",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "position"
+        ],
+        "missing_core": [
+          "protracted"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "bm25",
+          "units": [
+            "3.3",
+            "8",
+            "6"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": "Owner: Head of Emergency Planning, Madinat Al Sahil Emergency Management Office",
+        "section_ref": "8",
+        "reason": "estimate 2; anchor elements present: position; missing: protracted"
+      }
+    },
+    {
+      "id": "7.3",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": null,
+      "section_ref": null,
+      "flags": [
+        "no_supporting_evidence"
+      ],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": null,
+        "section_ref": null,
+        "role": "no_supporting_evidence",
+        "evidence": {
+          "region": {
+            "mode": "heading_a2",
+            "how": "heading",
+            "units": [
+              "7"
+            ],
+            "xref_units": [],
+            "rejected": [],
+            "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+          }
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": null,
+        "section_ref": null,
+        "reason": "estimate 2; no region sentence carries a required element"
+      }
+    },
+    {
+      "id": "7.4",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": "Owner: Head of Emergency Planning, Madinat Al Sahil Emergency Management Office",
+      "section_ref": "8",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Owner: Head of Emergency Planning, Madinat Al Sahil Emergency Management Office",
+        "section_ref": "8",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "position"
+        ],
+        "missing_core": [
+          "timing"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "bm25",
+          "units": [
+            "1.2",
+            "8",
+            "3.3"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": "Owner: Head of Emergency Planning, Madinat Al Sahil Emergency Management Office",
+        "section_ref": "8",
+        "reason": "estimate 2; anchor elements present: position; missing: timing"
+      }
+    },
+    {
+      "id": "8.1",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": "Essential services such as water, power and hospitals are restored as a priority",
+      "section_ref": "3.3",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Essential services such as water, power and hospitals are restored as a priority",
+        "section_ref": "3.3",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "continuity"
+        ],
+        "missing_core": [
+          "position",
+          "timing"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "3.3"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": "Essential services such as water, power and hospitals are restored as a priority",
+        "section_ref": "3.3",
+        "reason": "estimate 2; anchor elements present: continuity; missing: position, timing"
+      }
+    },
+    {
+      "id": "8.2",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": null,
+      "section_ref": null,
+      "flags": [
+        "no_supporting_evidence"
+      ],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": null,
+        "section_ref": null,
+        "role": "no_supporting_evidence",
+        "evidence": {
+          "region": {
+            "mode": "heading_a2",
+            "how": "heading",
+            "units": [
+              "3.3"
+            ],
+            "xref_units": [],
+            "rejected": [],
+            "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+          }
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": null,
+        "section_ref": null,
+        "reason": "estimate 2; no region sentence carries a required element"
+      }
+    },
+    {
+      "id": "8.3",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": null,
+      "section_ref": null,
+      "flags": [
+        "no_supporting_evidence"
+      ],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": null,
+        "section_ref": null,
+        "role": "no_supporting_evidence",
+        "evidence": {
+          "region": {
+            "mode": "heading_a2",
+            "how": "heading",
+            "units": [
+              "C"
+            ],
+            "xref_units": [],
+            "rejected": [],
+            "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+          }
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": null,
+        "section_ref": null,
+        "reason": "estimate 2; no region sentence carries a required element"
+      }
+    },
+    {
+      "id": "8.4",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": null,
+      "section_ref": null,
+      "flags": [
+        "no_supporting_evidence"
+      ],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": null,
+        "section_ref": null,
+        "role": "no_supporting_evidence",
+        "evidence": {
+          "region": {
+            "mode": "heading_a2",
+            "how": "heading",
+            "units": [
+              "C"
+            ],
+            "xref_units": [],
+            "rejected": [],
+            "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+          }
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": null,
+        "section_ref": null,
+        "reason": "estimate 2; no region sentence carries a required element"
+      }
+    },
+    {
+      "id": "9.1",
+      "score": 1,
+      "judge_scores": [
+        1
+      ],
+      "score_exact": 1.0,
+      "quote": null,
+      "section_ref": null,
+      "flags": [
+        "no_supporting_evidence"
+      ],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": null,
+        "section_ref": null,
+        "role": "no_supporting_evidence",
+        "evidence": {
+          "region": {
+            "mode": "heading_a2",
+            "how": "heading",
+            "units": [
+              "6"
+            ],
+            "xref_units": [],
+            "rejected": [],
+            "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+          }
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 1,
+        "quote": null,
+        "section_ref": null,
+        "reason": "estimate 1; no region sentence carries a required element"
+      }
+    },
+    {
+      "id": "9.2",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": null,
+      "section_ref": null,
+      "flags": [
+        "no_supporting_evidence"
+      ],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": null,
+        "section_ref": null,
+        "role": "no_supporting_evidence",
+        "evidence": {
+          "region": {
+            "mode": "heading_a2",
+            "how": "heading",
+            "units": [
+              "6",
+              "B"
+            ],
+            "xref_units": [],
+            "rejected": [],
+            "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+          }
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": null,
+        "section_ref": null,
+        "reason": "estimate 2; no region sentence carries a required element"
+      }
+    },
+    {
+      "id": "9.3",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": "Records should be kept",
+      "section_ref": "6",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Records should be kept",
+        "section_ref": "6",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "records"
+        ],
+        "missing_core": [
+          "position",
+          "retention",
+          "system"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "bm25",
+          "units": [
+            "6",
+            "1.2",
+            "3.2"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": "Records should be kept",
+        "section_ref": "6",
+        "reason": "estimate 2; anchor elements present: records; missing: position, retention, system"
+      }
+    },
+    {
+      "id": "10.1",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": "Owner: Head of Emergency Planning, Madinat Al Sahil Emergency Management Office",
+      "section_ref": "8",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Owner: Head of Emergency Planning, Madinat Al Sahil Emergency Management Office",
+        "section_ref": "8",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "owner",
+          "position"
+        ],
+        "missing_core": [
+          "keep_current"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "bm25",
+          "units": [
+            "8",
+            "1.2",
+            "4"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": "Owner: Head of Emergency Planning, Madinat Al Sahil Emergency Management Office",
+        "section_ref": "8",
+        "reason": "estimate 2; anchor elements present: owner, position; missing: keep_current"
+      }
+    },
+    {
+      "id": "10.2",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": "This plan expires on 31 December 2026",
+      "section_ref": "8",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "This plan expires on 31 December 2026",
+        "section_ref": "8",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "expiry"
+        ],
+        "missing_core": [
+          "review_trigger"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "bm25",
+          "units": [
+            "8",
+            "1.2",
+            "3.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": "This plan expires on 31 December 2026",
+        "section_ref": "8",
+        "reason": "estimate 2; anchor elements present: expiry; missing: review_trigger"
+      }
+    },
+    {
+      "id": "10.3",
+      "score": 1,
+      "judge_scores": [
+        1
+      ],
+      "score_exact": 1.0,
+      "quote": null,
+      "section_ref": null,
+      "flags": [
+        "quote_rejected"
+      ],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": null,
+        "section_ref": null,
+        "role": "quote_rejected",
+        "quote_check": "too_short",
+        "supports": [
+          "version"
+        ],
+        "missing_core": [
+          "distribution"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "bm25",
+          "units": [
+            "8",
+            "1.2",
+            "6"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 1,
+        "quote": null,
+        "section_ref": null,
+        "reason": "estimate 1; anchor elements present: version; missing: distribution"
+      }
+    },
+    {
+      "id": "10.4",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": null,
+      "section_ref": null,
+      "flags": [
+        "no_supporting_evidence"
+      ],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": null,
+        "section_ref": null,
+        "role": "no_supporting_evidence",
+        "evidence": {
+          "region": {
+            "mode": "heading_a2",
+            "how": "bm25",
+            "units": [
+              "A",
+              "4",
+              "8"
+            ],
+            "xref_units": [],
+            "rejected": [],
+            "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+          }
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": null,
+        "section_ref": null,
+        "reason": "estimate 2; no region sentence carries a required element"
+      }
+    },
+    {
+      "id": "10.5",
+      "score": 1,
+      "judge_scores": [
+        1
+      ],
+      "score_exact": 1.0,
+      "quote": "Owner: Head of Emergency Planning, Madinat Al Sahil Emergency Management Office",
+      "section_ref": "8",
+      "flags": [
+        "closest_passage_showing_gap"
+      ],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Owner: Head of Emergency Planning, Madinat Al Sahil Emergency Management Office",
+        "section_ref": "8",
+        "role": "closest_passage_showing_gap",
+        "quote_check": "ok",
+        "supports": [
+          "position"
+        ],
+        "missing_core": [
+          "schedule",
+          "training"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "bm25",
+          "units": [
+            "8"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "unqualified": "anchor 1 'Training is mentioned' vs anchors 2-3 described arrangements / schedule with participating positions: anchor 2 needs training DESCRIBED (purpose or content), anchor 3 adds dates/frequency and participants: a provision is an activity with a described purpose/content, a cadence, participants or a named/dated exercise held",
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 1,
+        "quote": "Owner: Head of Emergency Planning, Madinat Al Sahil Emergency Management Office",
+        "section_ref": "8",
+        "reason": "estimate 1; anchor elements present: position; missing: schedule, training"
+      }
+    }
+  ],
+  "domain_scores": {
+    "1": 45.0,
+    "2": 43.75,
+    "3": 45.0,
+    "4": 50.0,
+    "5": 37.5,
+    "6": 50.0,
+    "7": 50.0,
+    "8": 50.0,
+    "9": 41.67,
+    "10": 40.0
+  },
+  "total": 45.71,
+  "automatic_fails": [],
+  "facility_flags": [],
+  "verdict_proposed": "Refused",
+  "conditions": [],
+  "refusal_reasons": [
+    "total 45.71 below 65",
+    "domain 5 at 37.5 below 40"
+  ],
+  "untested_assumptions": [
+    "It is assumed that buildings in the older districts may be damaged and that roads may be blocked by debris"
+  ],
+  "review": {
+    "reviewer": null,
+    "verdict_final": null,
+    "overrides": []
+  },
+  "computed_at": "2026-09-10T11:00:00+04:00",
+  "weight_scored_4_pct": 0.0,
+  "review_flags": [
+    "domain_5_near_40.0",
+    "domain_9_near_40.0",
+    "domain_10_near_40.0",
+    "layout_incomplete",
+    "criterion_1.3:closest_passage_showing_gap",
+    "criterion_2.1:no_supporting_evidence",
+    "criterion_2.4:no_supporting_evidence",
+    "criterion_3.3:capped_by_cpu_heuristic:anchor-defining element absent from the mapped sections",
+    "criterion_3.3:closest_passage_showing_gap",
+    "criterion_4.5:no_supporting_evidence",
+    "criterion_5.2:no_supporting_evidence",
+    "criterion_5.3:no_supporting_evidence",
+    "criterion_5.4:no_supporting_evidence",
+    "criterion_7.3:no_supporting_evidence",
+    "criterion_8.2:no_supporting_evidence",
+    "criterion_8.3:no_supporting_evidence",
+    "criterion_8.4:no_supporting_evidence",
+    "criterion_9.1:no_supporting_evidence",
+    "criterion_9.2:no_supporting_evidence",
+    "criterion_10.3:quote_rejected",
+    "criterion_10.4:no_supporting_evidence",
+    "criterion_10.5:closest_passage_showing_gap"
+  ],
+  "language_assessed": "en",
+  "cpu_context": {
+    "hazard_forecastable": null,
+    "relies_on_outside_help": null
+  },
+  "caps_applied": {
+    "1.2": [
+      2,
+      "fewer than half of the anchor-3 elements found in the mapped sections",
+      "cpu_heuristic"
+    ],
+    "1.3": [
+      1,
+      "anchor 1 only: anchor 1: says powers 'may be delegated' without saying which or to whom; anchor 2 names the delegated powers or the recipient",
+      "cpu_heuristic"
+    ],
+    "2.1": [
+      2,
+      "fewer than half of the anchor-3 elements found in the mapped sections",
+      "cpu_heuristic"
+    ],
+    "2.4": [
+      2,
+      "fewer than half of the anchor-3 elements found in the mapped sections",
+      "cpu_heuristic"
+    ],
+    "3.2": [
+      2,
+      "anchor-defining element absent from the mapped sections",
+      "cpu_heuristic"
+    ],
+    "3.3": [
+      1,
+      "anchor-defining element absent from the mapped sections",
+      "cpu_heuristic"
+    ],
+    "3.5": [
+      2,
+      "fewer than half of the anchor-3 elements found in the mapped sections",
+      "cpu_heuristic"
+    ],
+    "4.5": [
+      2,
+      "fewer than half of the anchor-3 elements found in the mapped sections",
+      "cpu_heuristic"
+    ],
+    "5.2": [
+      2,
+      "fewer than half of the anchor-3 elements found in the mapped sections",
+      "cpu_heuristic"
+    ],
+    "5.3": [
+      2,
+      "fewer than half of the anchor-3 elements found in the mapped sections",
+      "cpu_heuristic"
+    ],
+    "5.4": [
+      2,
+      "fewer than half of the anchor-3 elements found in the mapped sections",
+      "cpu_heuristic"
+    ],
+    "6.1": [
+      2,
+      "fewer than half of the anchor-3 elements found in the mapped sections",
+      "cpu_heuristic"
+    ],
+    "6.2": [
+      2,
+      "fewer than half of the anchor-3 elements found in the mapped sections",
+      "cpu_heuristic"
+    ],
+    "6.3": [
+      2,
+      "fewer than half of the anchor-3 elements found in the mapped sections",
+      "cpu_heuristic"
+    ],
+    "6.4": [
+      2,
+      "fewer than half of the anchor-3 elements found in the mapped sections",
+      "cpu_heuristic"
+    ],
+    "6.5": [
+      2,
+      "fewer than half of the anchor-3 elements found in the mapped sections",
+      "cpu_heuristic"
+    ],
+    "7.3": [
+      2,
+      "fewer than half of the anchor-3 elements found in the mapped sections",
+      "cpu_heuristic"
+    ],
+    "8.1": [
+      2,
+      "fewer than half of the anchor-3 elements found in the mapped sections",
+      "cpu_heuristic"
+    ],
+    "8.2": [
+      2,
+      "fewer than half of the anchor-3 elements found in the mapped sections",
+      "cpu_heuristic"
+    ],
+    "8.3": [
+      2,
+      "fewer than half of the anchor-3 elements found in the mapped sections",
+      "cpu_heuristic"
+    ],
+    "8.4": [
+      2,
+      "fewer than half of the anchor-3 elements found in the mapped sections",
+      "cpu_heuristic"
+    ],
+    "9.1": [
+      1,
+      "anchor 1 only: anchor 1: funding is mentioned; anchor 2 describes emergency procurement",
+      "cpu_heuristic"
+    ],
+    "9.2": [
+      2,
+      "fewer than half of the anchor-3 elements found in the mapped sections",
+      "cpu_heuristic"
+    ],
+    "9.3": [
+      2,
+      "fewer than half of the anchor-3 elements found in the mapped sections",
+      "cpu_heuristic"
+    ],
+    "10.1": [
+      2,
+      "an element anchor 3 requires is not stated (or only negated/hedged) in the mapped sections",
+      "cpu_heuristic"
+    ],
+    "10.2": [
+      2,
+      "an element anchor 3 requires is not stated (or only negated/hedged) in the mapped sections",
+      "cpu_heuristic"
+    ],
+    "10.3": [
+      1,
+      "only some of the separately required elements exist (anchor 0/1 count rule)",
+      "cpu_heuristic"
+    ],
+    "10.4": [
+      2,
+      "fewer than half of the anchor-3 elements found in the mapped sections",
+      "cpu_heuristic"
+    ],
+    "10.5": [
+      1,
+      "no eligible sentence under the matching heading (empty, or only vocabulary/hypothetical/missing-annex pointers) and no topic evidence elsewhere (anchor 1: mention only)",
+      "cpu_heuristic"
+    ]
+  },
+  "evidence_coverage": {
+    "supporting": 25,
+    "closest_passage_showing_gap": 3,
+    "absent": 2,
+    "no_supporting_evidence": 13,
+    "deterministic": 0,
+    "quote_rejected": 1
+  },
+  "experimental_schema": "cpu_single_judge_scorecard/1.0",
+  "assessment_profile": "STRICT_RELEASE_SINGLE",
+  "provenance": {
+    "rubric_sha256": "sha256:5446a5789ed1e744784842bfb1c35fc1b3ca7b1256a0d81ec61a856e994d391c",
+    "plan_sha256": {
+      "ar": "sha256:d6ec8a5f2826cc42535af47a0a111af5f4dfae3f60122b50dfb9f5fecf4a21a9",
+      "en": "sha256:2698a0fc25b3f08c07eabff98263f6ba6ef60feb9162ac776ea2db03e7ccc6cf"
+    },
+    "code_sha256": "sha256:615e00a9c97cbca31eddec8ee3a4e0cc9de21b911c0240ccd1fe3bb9f55f4d59",
+    "competition_eligibility": "NOT ELIGIBLE: this release intentionally uses one classical CPU model family. It does not satisfy the brief's mandatory two-independent-family requirement unless the organisers grant an explicit exception."
+  },
+  "experimental_schema_check": {
+    "id": "cpu_single_judge_scorecard/1.0",
+    "valid": true,
+    "errors": []
+  },
+  "scorecard_schema_check": {
+    "valid": false,
+    "errors": [
+      "[{'model': 'v11b-strict (ordinal, C=0.1)', 'family': 'cpu:linear-ordinal-logistic (scikit-learn)', 'local': True, 'fitted_independently': True, 'sampling_temperature': 'not_applicable (deterministic CPU estimator; no sampling, no API call)', 'artifact_sha256': 'sha256:659d105080e2a861c5e6bd39e97747bcdc55a631e0c0d6f4751b83cd0e2fb3e2'}] is too short"
+    ],
+    "note": "the UNCHANGED official schema; a genuine one-judge record cannot satisfy its minimum of two judges"
+  }
+}

@@ -1,0 +1,2178 @@
+{
+  "assessment_type": "cpu_experimental",
+  "official_scorecard": false,
+  "competition_panel_compliance": "NOT ELIGIBLE: this release intentionally uses one classical CPU model family. It does not satisfy the brief's mandatory two-independent-family requirement unless the organisers grant an explicit exception.",
+  "plan_id": "PLN-TEL-022",
+  "plan_version": "1.1",
+  "rubric_version": "1.0",
+  "run_id": "CPU-659d105080e2-PLN-TEL-022",
+  "judges": [
+    {
+      "model": "v11b-strict (ordinal, C=0.1)",
+      "family": "cpu:linear-ordinal-logistic (scikit-learn)",
+      "local": true,
+      "fitted_independently": true,
+      "sampling_temperature": "not_applicable (deterministic CPU estimator; no sampling, no API call)",
+      "artifact_sha256": "sha256:659d105080e2a861c5e6bd39e97747bcdc55a631e0c0d6f4751b83cd0e2fb3e2"
+    }
+  ],
+  "estimator": {
+    "method": "cpu: deterministic checks + evidence facets + ordinal",
+    "configuration": "v11b-strict",
+    "engine": "cpu-1.1",
+    "feature_version": "feat-11",
+    "evidence_version": "ev-9",
+    "artifact_sha256": "sha256:659d105080e2a861c5e6bd39e97747bcdc55a631e0c0d6f4751b83cd0e2fb3e2",
+    "training_groups": [
+      "PLN-AIR-014",
+      "PLN-FLD-011",
+      "PLN-FOG-019",
+      "PLN-OIL-020",
+      "PLN-PRT-013",
+      "PLN-SND-021",
+      "PLN-WTR-001"
+    ],
+    "excluded_groups": [],
+    "family": null,
+    "local": true,
+    "uncertainty": "raw class probabilities are not calibrated confidence; development grouped-CV metrics are in EXPERIMENTS.md"
+  },
+  "criteria": [
+    {
+      "id": "1.1",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "This plan is issued under Madinat Al Sahil Emergency Management Regulation No. 4 of 2022, Article 12 and Article 24 (power to direct telecommunications operators in an emergency), held by the Emergency Management Office",
+      "section_ref": "1.3",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "This plan is issued under Madinat Al Sahil Emergency Management Regulation No. 4 of 2022, Article 12 and Article 24 (power to direct telecommunications operators in an emergency), held by the Emergency Management Office",
+        "section_ref": "1.3",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "legal",
+          "organisation"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "1.3"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "This plan is issued under Madinat Al Sahil Emergency Management Regulation No. 4 of 2022, Article 12 and Article 24 (power to direct telecommunications operators in an emergency), held by the Emergency Management Office",
+        "section_ref": "1.3",
+        "reason": "estimate 3; anchor elements present: legal, organisation; missing: none"
+      }
+    },
+    {
+      "id": "1.2",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Binding standards: the national emergency management standard, 2024 edition, for all entities; the national emergency communications standard, 2023 edition, for every lead entity",
+      "section_ref": "1.3",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Binding standards: the national emergency management standard, 2024 edition, for all entities; the national emergency communications standard, 2023 edition, for every lead entity",
+        "section_ref": "1.3",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "binds",
+          "edition",
+          "standard"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "1.3"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Binding standards: the national emergency management standard, 2024 edition, for all entities; the national emergency communications standard, 2023 edition, for every lead entity",
+        "section_ref": "1.3",
+        "reason": "estimate 3; anchor elements present: binds, edition, standard; missing: none"
+      }
+    },
+    {
+      "id": "1.3",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "At Level 2 the Director General delegates the Article 24 power to the Head of Emergency Communications",
+      "section_ref": "1.3",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "At Level 2 the Director General delegates the Article 24 power to the Head of Emergency Communications",
+        "section_ref": "1.3",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "delegate",
+          "level",
+          "position"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "1.3"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "At Level 2 the Director General delegates the Article 24 power to the Head of Emergency Communications",
+        "section_ref": "1.3",
+        "reason": "estimate 3; anchor elements present: delegate, level, position; missing: none"
+      }
+    },
+    {
+      "id": "1.4",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Area: the whole municipal area, 410 km²",
+      "section_ref": "1.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Area: the whole municipal area, 410 km²",
+        "section_ref": "1.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "area",
+          "quantity"
+        ],
+        "missing_core": [
+          "population",
+          "time_frame"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "1.1",
+            "1.2"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Area: the whole municipal area, 410 km²",
+        "section_ref": "1.2",
+        "reason": "estimate 3; anchor elements present: area, quantity; missing: population, time_frame"
+      }
+    },
+    {
+      "id": "1.5",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "a) The emergency radio network stays available on its own power for 72 hours",
+      "section_ref": "1.4",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "a) The emergency radio network stays available on its own power for 72 hours",
+        "section_ref": "1.4",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "assumption",
+          "quantity"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "1.4"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "a) The emergency radio network stays available on its own power for 72 hours",
+        "section_ref": "1.4",
+        "reason": "estimate 3; anchor elements present: assumption, quantity; missing: none"
+      }
+    },
+    {
+      "id": "2.1",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "It answers the registered risk of a loss of mobile and fixed telephone networks across the city for more than 6 hours after a core network equipment failure, rated Medium-High",
+      "section_ref": "1.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "It answers the registered risk of a loss of mobile and fixed telephone networks across the city for more than 6 hours after a core network equipment failure, rated Medium-High",
+        "section_ref": "1.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "quantity",
+          "risk_ref"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "1.1",
+            "1.2"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "It answers the registered risk of a loss of mobile and fixed telephone networks across the city for more than 6 hours after a core network equipment failure, rated Medium-High",
+        "section_ref": "1.1",
+        "reason": "estimate 3; anchor elements present: quantity, risk_ref; missing: none"
+      }
+    },
+    {
+      "id": "2.2",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Phases: outage (first hour, until entities switch to backup channels); sustained outage (1 to 72 hours); restoration (up to 12 hours of staged return",
+      "section_ref": "1.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Phases: outage (first hour, until entities switch to backup channels); sustained outage (1 to 72 hours); restoration (up to 12 hours of staged return",
+        "section_ref": "1.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "duration",
+          "phase",
+          "transition"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "1.2",
+            "3.3",
+            "3.4",
+            "3.5"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Phases: outage (first hour, until entities switch to backup channels); sustained outage (1 to 72 hours); restoration (up to 12 hours of staged return",
+        "section_ref": "1.2",
+        "reason": "estimate 3; anchor elements present: duration, phase, transition; missing: none"
+      }
+    },
+    {
+      "id": "2.3",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "It answers the registered risk of a loss of mobile and fixed telephone networks across the city for more than 6 hours after a core network equipment failure, rated Medium-High",
+      "section_ref": "1.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "It answers the registered risk of a loss of mobile and fixed telephone networks across the city for more than 6 hours after a core network equipment failure, rated Medium-High",
+        "section_ref": "1.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "quantity",
+          "rating"
+        ],
+        "missing_core": [
+          "tolerable"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "1.1",
+            "1.2",
+            "2"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "It answers the registered risk of a loss of mobile and fixed telephone networks across the city for more than 6 hours after a core network equipment failure, rated Medium-High",
+        "section_ref": "1.1",
+        "reason": "estimate 3; anchor elements present: quantity, rating; missing: tolerable"
+      }
+    },
+    {
+      "id": "2.4",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Knock-on hazards: residents unable to call ambulances, handled by the Ambulance Service Control Manager through emergency reporting points; and loss of the SMS alert system, handled by the Head of Emergency Communications through radio broadcasts",
+      "section_ref": "1.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Knock-on hazards: residents unable to call ambulances, handled by the Ambulance Service Control Manager through emergency reporting points; and loss of the SMS alert system, handled by the Head of Emergency Communications through radio broadcasts",
+        "section_ref": "1.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "knockon",
+          "position"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "1.1",
+            "1.2"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Knock-on hazards: residents unable to call ambulances, handled by the Ambulance Service Control Manager through emergency reporting points; and loss of the SMS alert system, handled by the Head of Emergency Communications through radio broadcasts",
+        "section_ref": "1.2",
+        "reason": "estimate 3; anchor elements present: knockon, position; missing: none"
+      }
+    },
+    {
+      "id": "3.1",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Level 1 starts radio checks; Level 2 moves all entities to backup channels and opens emergency reporting points; Level 3 opens the Emergency Operations Centre in full",
+      "section_ref": "3.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Level 1 starts radio checks; Level 2 moves all entities to backup channels and opens emergency reporting points; Level 3 opens the Emergency Operations Centre in full",
+        "section_ref": "3.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "activates",
+          "level"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "3.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Level 1 starts radio checks; Level 2 moves all entities to backup channels and opens emergency reporting points; Level 3 opens the Emergency Operations Centre in full",
+        "section_ref": "3.1",
+        "reason": "estimate 3; anchor elements present: activates, level; missing: none"
+      }
+    },
+    {
+      "id": "3.2",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Level 1 is declared by the Emergency Management Office Duty Officer when the operator reports loss of service to more than 10% of customers for 30 minutes",
+      "section_ref": "3.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Level 1 is declared by the Emergency Management Office Duty Officer when the operator reports loss of service to more than 10% of customers for 30 minutes",
+        "section_ref": "3.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "level",
+          "trigger_quant"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "3.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Level 1 is declared by the Emergency Management Office Duty Officer when the operator reports loss of service to more than 10% of customers for 30 minutes",
+        "section_ref": "3.1",
+        "reason": "estimate 3; anchor elements present: level, trigger_quant; missing: none"
+      }
+    },
+    {
+      "id": "3.3",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Level 1 is declared by the Emergency Management Office Duty Officer when the operator reports loss of service to more than 10% of customers for 30 minutes",
+      "section_ref": "3.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Level 1 is declared by the Emergency Management Office Duty Officer when the operator reports loss of service to more than 10% of customers for 30 minutes",
+        "section_ref": "3.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "declare",
+          "level",
+          "position"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "3.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Level 1 is declared by the Emergency Management Office Duty Officer when the operator reports loss of service to more than 10% of customers for 30 minutes",
+        "section_ref": "3.1",
+        "reason": "estimate 3; anchor elements present: declare, level, position; missing: none"
+      }
+    },
+    {
+      "id": "3.4",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "The Duty Officer sends each declaration within 15 minutes by emergency radio to every lead entity and both hospitals",
+      "section_ref": "3.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The Duty Officer sends each declaration within 15 minutes by emergency radio to every lead entity and both hospitals",
+        "section_ref": "3.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "channel",
+          "recipients",
+          "timing"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "3.1",
+            "3.2",
+            "7.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "The Duty Officer sends each declaration within 15 minutes by emergency radio to every lead entity and both hospitals",
+        "section_ref": "3.2",
+        "reason": "estimate 3; anchor elements present: channel, recipients, timing; missing: none"
+      }
+    },
+    {
+      "id": "3.5",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Level 1 is declared by the Emergency Management Office Duty Officer when the operator reports loss of service to more than 10% of customers for 30 minutes",
+      "section_ref": "3.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Level 1 is declared by the Emergency Management Office Duty Officer when the operator reports loss of service to more than 10% of customers for 30 minutes",
+        "section_ref": "3.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "position",
+          "trigger_quant"
+        ],
+        "missing_core": [
+          "national"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "3.1",
+            "3.2"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Level 1 is declared by the Emergency Management Office Duty Officer when the operator reports loss of service to more than 10% of customers for 30 minutes",
+        "section_ref": "3.1",
+        "reason": "estimate 3; anchor elements present: position, trigger_quant; missing: national"
+      }
+    },
+    {
+      "id": "4.1",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "The Emergency Management Office leads this plan; the Head of Emergency Communications exercises the lead from Level 2",
+      "section_ref": "4.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The Emergency Management Office leads this plan; the Head of Emergency Communications exercises the lead from Level 2",
+        "section_ref": "4.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "lead",
+          "position"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "4.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "The Emergency Management Office leads this plan; the Head of Emergency Communications exercises the lead from Level 2",
+        "section_ref": "4.1",
+        "reason": "estimate 3; anchor elements present: lead, position; missing: none"
+      }
+    },
+    {
+      "id": "4.2",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Ambulance Service: emergency reporting points within 1 hour of Level 2",
+      "section_ref": "4.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Ambulance Service: emergency reporting points within 1 hour of Level 2",
+        "section_ref": "4.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "organisation",
+          "timing"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "4.2"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Ambulance Service: emergency reporting points within 1 hour of Level 2",
+        "section_ref": "4.2",
+        "reason": "estimate 3; anchor elements present: organisation, timing; missing: none"
+      }
+    },
+    {
+      "id": "4.3",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Emergency Management Office Duty Officer (deputy: Assistant Duty Officer); Head of Emergency Communications (deputy: Media Duty Officer); Director General, Emergency Management Office (deputy: Deputy Director General); Ambulance Service Control Manager (deputy: Duty Control Supervisor); Network Recovery Manager, Al Sahil Telecom (deputy: Network Operations Lead",
+      "section_ref": "4.3",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Emergency Management Office Duty Officer (deputy: Assistant Duty Officer); Head of Emergency Communications (deputy: Media Duty Officer); Director General, Emergency Management Office (deputy: Deputy Director General); Ambulance Service Control Manager (deputy: Duty Control Supervisor); Network Recovery Manager, Al Sahil Telecom (deputy: Network Operations Lead",
+        "section_ref": "4.3",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "position"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "4.3"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Emergency Management Office Duty Officer (deputy: Assistant Duty Officer); Head of Emergency Communications (deputy: Media Duty Officer); Director General, Emergency Management Office (deputy: Deputy Director General); Ambulance Service Control Manager (deputy: Duty Control Supervisor); Network Recovery Manager, Al Sahil Telecom (deputy: Network Operations Lead",
+        "section_ref": "4.3",
+        "reason": "estimate 3; anchor elements present: position; missing: none"
+      }
+    },
+    {
+      "id": "4.4",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Emergency Management Office Duty Officer (deputy: Assistant Duty Officer); Head of Emergency Communications (deputy: Media Duty Officer); Director General, Emergency Management Office (deputy: Deputy Director General); Ambulance Service Control Manager (deputy: Duty Control Supervisor); Network Recovery Manager, Al Sahil Telecom (deputy: Network Operations Lead",
+      "section_ref": "4.3",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Emergency Management Office Duty Officer (deputy: Assistant Duty Officer); Head of Emergency Communications (deputy: Media Duty Officer); Director General, Emergency Management Office (deputy: Deputy Director General); Ambulance Service Control Manager (deputy: Duty Control Supervisor); Network Recovery Manager, Al Sahil Telecom (deputy: Network Operations Lead",
+        "section_ref": "4.3",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "alternate",
+          "position"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "4.3"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Emergency Management Office Duty Officer (deputy: Assistant Duty Officer); Head of Emergency Communications (deputy: Media Duty Officer); Director General, Emergency Management Office (deputy: Deputy Director General); Ambulance Service Control Manager (deputy: Duty Control Supervisor); Network Recovery Manager, Al Sahil Telecom (deputy: Network Operations Lead",
+        "section_ref": "4.3",
+        "reason": "estimate 3; anchor elements present: alternate, position; missing: none"
+      }
+    },
+    {
+      "id": "4.5",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "The Head of Emergency Communications commits satellite phones and radio sets from the Emergency Management Office store; the Ambulance Service Control Manager commits ambulances to reporting points",
+      "section_ref": "4.4",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The Head of Emergency Communications commits satellite phones and radio sets from the Emergency Management Office store; the Ambulance Service Control Manager commits ambulances to reporting points",
+        "section_ref": "4.4",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "commit",
+          "position"
+        ],
+        "missing_core": [
+          "limit"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "4.4",
+            "B"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "The Head of Emergency Communications commits satellite phones and radio sets from the Emergency Management Office store; the Ambulance Service Control Manager commits ambulances to reporting points",
+        "section_ref": "4.4",
+        "reason": "estimate 3; anchor elements present: commit, position; missing: limit"
+      }
+    },
+    {
+      "id": "5.1",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Satellite phones: need 50, available 40 (RES-0480), a shortfall of 10",
+      "section_ref": "B",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Satellite phones: need 50, available 40 (RES-0480), a shortfall of 10",
+        "section_ref": "B",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "resource_ref",
+          "resource_ref"
+        ],
+        "missing_core": [
+          "quantity"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "4.4",
+            "6.1",
+            "B"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Satellite phones: need 50, available 40 (RES-0480), a shortfall of 10",
+        "section_ref": "B",
+        "reason": "estimate 3; anchor elements present: resource_ref, resource_ref; missing: quantity"
+      }
+    },
+    {
+      "id": "5.2",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Satellite phones: need 50, available 40 (RES-0480), a shortfall of 10",
+      "section_ref": "B",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Satellite phones: need 50, available 40 (RES-0480), a shortfall of 10",
+        "section_ref": "B",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "available",
+          "need",
+          "shortfall"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "4.4",
+            "6.1",
+            "B"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Satellite phones: need 50, available 40 (RES-0480), a shortfall of 10",
+        "section_ref": "B",
+        "reason": "estimate 3; anchor elements present: available, need, shortfall; missing: none"
+      }
+    },
+    {
+      "id": "5.3",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": "Satellite phones: need 50, available 40 (RES-0480), a shortfall of 10",
+      "section_ref": "B",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Satellite phones: need 50, available 40 (RES-0480), a shortfall of 10",
+        "section_ref": "B",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "shortfall",
+          "shortfall"
+        ],
+        "missing_core": [
+          "phase",
+          "quantity"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "4.4",
+            "6.1",
+            "B"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": "Satellite phones: need 50, available 40 (RES-0480), a shortfall of 10",
+        "section_ref": "B",
+        "reason": "estimate 2; anchor elements present: shortfall, shortfall; missing: phase, quantity"
+      }
+    },
+    {
+      "id": "5.4",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": "The Head of Emergency Communications commits satellite phones and radio sets from the Emergency Management Office store; the Ambulance Service Control Manager commits ambulances to reporting points",
+      "section_ref": "4.4",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The Head of Emergency Communications commits satellite phones and radio sets from the Emergency Management Office store; the Ambulance Service Control Manager commits ambulances to reporting points",
+        "section_ref": "4.4",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "position"
+        ],
+        "missing_core": [
+          "closing_action",
+          "date",
+          "shortfall"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "4.4",
+            "6.1",
+            "B"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": "The Head of Emergency Communications commits satellite phones and radio sets from the Emergency Management Office store; the Ambulance Service Control Manager commits ambulances to reporting points",
+        "section_ref": "4.4",
+        "reason": "estimate 2; anchor elements present: position; missing: closing_action, date, shortfall"
+      }
+    },
+    {
+      "id": "6.1",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "The Emergency Management Office National Liaison Officer reports to the national emergency authority duty desk every 6 hours by satellite phone at Level 3",
+      "section_ref": "5.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The Emergency Management Office National Liaison Officer reports to the national emergency authority duty desk every 6 hours by satellite phone at Level 3",
+        "section_ref": "5.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "position",
+          "timing"
+        ],
+        "missing_core": [
+          "coordination"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "5.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "The Emergency Management Office National Liaison Officer reports to the national emergency authority duty desk every 6 hours by satellite phone at Level 3",
+        "section_ref": "5.1",
+        "reason": "estimate 3; anchor elements present: position, timing; missing: coordination"
+      }
+    },
+    {
+      "id": "6.2",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Lead entities report status every hour by emergency radio, with satellite phones as backup",
+      "section_ref": "7.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Lead entities report status every hour by emergency radio, with satellite phones as backup",
+        "section_ref": "7.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "backup",
+          "channel"
+        ],
+        "missing_core": [
+          "timing"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "7.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Lead entities report status every hour by emergency radio, with satellite phones as backup",
+        "section_ref": "7.1",
+        "reason": "estimate 3; anchor elements present: backup, channel; missing: timing"
+      }
+    },
+    {
+      "id": "6.3",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "The Head of Emergency Communications drafts and the Director General approves public messages, broadcast on radio at Level 2 and Level 3: \"Phone networks are down: for emergencies go to the nearest ambulance reporting point listed on radio",
+      "section_ref": "7.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The Head of Emergency Communications drafts and the Director General approves public messages, broadcast on radio at Level 2 and Level 3: \"Phone networks are down: for emergencies go to the nearest ambulance reporting point listed on radio",
+        "section_ref": "7.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "channel",
+          "declare",
+          "media_lines",
+          "warning"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "7.2"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "The Head of Emergency Communications drafts and the Director General approves public messages, broadcast on radio at Level 2 and Level 3: \"Phone networks are down: for emergencies go to the nearest ambulance reporting point listed on radio",
+        "section_ref": "7.2",
+        "reason": "estimate 3; anchor elements present: channel, declare, media_lines, warning; missing: none"
+      }
+    },
+    {
+      "id": "6.4",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Messages are broadcast in Arabic, English, Urdu and Hindi; Police patrols visit care homes and the home-care register addresses",
+      "section_ref": "7.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Messages are broadcast in Arabic, English, Urdu and Hindi; Police patrols visit care homes and the home-care register addresses",
+        "section_ref": "7.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "languages",
+          "source_census",
+          "vulnerable"
+        ],
+        "missing_core": [
+          "position"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "bm25",
+          "units": [
+            "7.2",
+            "1.1",
+            "8.1"
+          ],
+          "xref_units": [
+            "D",
+            "4.3"
+          ],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Messages are broadcast in Arabic, English, Urdu and Hindi; Police patrols visit care homes and the home-care register addresses",
+        "section_ref": "7.2",
+        "reason": "estimate 3; anchor elements present: languages, source_census, vulnerable; missing: position"
+      }
+    },
+    {
+      "id": "6.5",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "The Emergency Management Office National Liaison Officer reports to the national emergency authority duty desk every 6 hours by satellite phone at Level 3",
+      "section_ref": "5.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The Emergency Management Office National Liaison Officer reports to the national emergency authority duty desk every 6 hours by satellite phone at Level 3",
+        "section_ref": "5.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "liaison",
+          "national"
+        ],
+        "missing_core": [
+          "report_rhythm"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "bm25",
+          "units": [
+            "5.1",
+            "4.4",
+            "1.3"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "The Emergency Management Office National Liaison Officer reports to the national emergency authority duty desk every 6 hours by satellite phone at Level 3",
+        "section_ref": "5.1",
+        "reason": "estimate 3; anchor elements present: liaison, national; missing: report_rhythm"
+      }
+    },
+    {
+      "id": "7.1",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Within 1 hour the Ambulance Service Control Manager places ambulances at 12 emergency reporting points",
+      "section_ref": "3.3",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Within 1 hour the Ambulance Service Control Manager places ambulances at 12 emergency reporting points",
+        "section_ref": "3.3",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "position"
+        ],
+        "missing_core": [
+          "lead_time"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "3.3"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Within 1 hour the Ambulance Service Control Manager places ambulances at 12 emergency reporting points",
+        "section_ref": "3.3",
+        "reason": "estimate 3; anchor elements present: position; missing: lead_time"
+      }
+    },
+    {
+      "id": "7.2",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Within 1 hour the Ambulance Service Control Manager places ambulances at 12 emergency reporting points",
+      "section_ref": "3.3",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Within 1 hour the Ambulance Service Control Manager places ambulances at 12 emergency reporting points",
+        "section_ref": "3.3",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "position"
+        ],
+        "missing_core": [
+          "protracted"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "3.3",
+            "3.4",
+            "3.5"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Within 1 hour the Ambulance Service Control Manager places ambulances at 12 emergency reporting points",
+        "section_ref": "3.3",
+        "reason": "estimate 3; anchor elements present: position; missing: protracted"
+      }
+    },
+    {
+      "id": "7.3",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Decision point: the Head of Emergency Communications decides at H+2 whether to request a Level 3 declaration, based on the operator's restoration estimate",
+      "section_ref": "3.3",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Decision point: the Head of Emergency Communications decides at H+2 whether to request a Level 3 declaration, based on the operator's restoration estimate",
+        "section_ref": "3.3",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "decision_point",
+          "position"
+        ],
+        "missing_core": [
+          "handoff"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "3.3",
+            "3.4",
+            "3.5"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Decision point: the Head of Emergency Communications decides at H+2 whether to request a Level 3 declaration, based on the operator's restoration estimate",
+        "section_ref": "3.3",
+        "reason": "estimate 3; anchor elements present: decision_point, position; missing: handoff"
+      }
+    },
+    {
+      "id": "7.4",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Within 1 hour the Ambulance Service Control Manager places ambulances at 12 emergency reporting points",
+      "section_ref": "3.3",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Within 1 hour the Ambulance Service Control Manager places ambulances at 12 emergency reporting points",
+        "section_ref": "3.3",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "position",
+          "timing"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "3.3",
+            "3.4",
+            "3.5"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Within 1 hour the Ambulance Service Control Manager places ambulances at 12 emergency reporting points",
+        "section_ref": "3.3",
+        "reason": "estimate 3; anchor elements present: position, timing; missing: none"
+      }
+    },
+    {
+      "id": "8.1",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Priorities: hospitals and the Emergency Operations Centre first, within 2 hours of core restoration, by the operator's Network Recovery Manager; emergency reporting points closed last",
+      "section_ref": "3.5",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Priorities: hospitals and the Emergency Operations Centre first, within 2 hours of core restoration, by the operator's Network Recovery Manager; emergency reporting points closed last",
+        "section_ref": "3.5",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "continuity",
+          "position",
+          "timing"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "3.5"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Priorities: hospitals and the Emergency Operations Centre first, within 2 hours of core restoration, by the operator's Network Recovery Manager; emergency reporting points closed last",
+        "section_ref": "3.5",
+        "reason": "estimate 3; anchor elements present: continuity, position, timing; missing: none"
+      }
+    },
+    {
+      "id": "8.2",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Priorities: hospitals and the Emergency Operations Centre first, within 2 hours of core restoration, by the operator's Network Recovery Manager; emergency reporting points closed last",
+      "section_ref": "3.5",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Priorities: hospitals and the Emergency Operations Centre first, within 2 hours of core restoration, by the operator's Network Recovery Manager; emergency reporting points closed last",
+        "section_ref": "3.5",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "position",
+          "sequence"
+        ],
+        "missing_core": [
+          "standdown",
+          "trigger_quant"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "3.5"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Priorities: hospitals and the Emergency Operations Centre first, within 2 hours of core restoration, by the operator's Network Recovery Manager; emergency reporting points closed last",
+        "section_ref": "3.5",
+        "reason": "estimate 3; anchor elements present: position, sequence; missing: standdown, trigger_quant"
+      }
+    },
+    {
+      "id": "8.3",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "AST-0006 Al Sahil General Hospital and AST-0007 Al Sahil East Hospital (radio watch); AST-0011 Al Sahil Power Station (power to the network); facility plans PLN-HLT-004 and PLN-PWR-005",
+      "section_ref": "C",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "AST-0006 Al Sahil General Hospital and AST-0007 Al Sahil East Hospital (radio watch); AST-0011 Al Sahil Power Station (power to the network); facility plans PLN-HLT-004 and PLN-PWR-005",
+        "section_ref": "C",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "facility_plan"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "C"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "AST-0006 Al Sahil General Hospital and AST-0007 Al Sahil East Hospital (radio watch); AST-0011 Al Sahil Power Station (power to the network); facility plans PLN-HLT-004 and PLN-PWR-005",
+        "section_ref": "C",
+        "reason": "estimate 3; anchor elements present: facility_plan; missing: none"
+      }
+    },
+    {
+      "id": "8.4",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": "AST-0006 Al Sahil General Hospital and AST-0007 Al Sahil East Hospital (radio watch); AST-0011 Al Sahil Power Station (power to the network); facility plans PLN-HLT-004 and PLN-PWR-005",
+      "section_ref": "C",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "AST-0006 Al Sahil General Hospital and AST-0007 Al Sahil East Hospital (radio watch); AST-0011 Al Sahil Power Station (power to the network); facility plans PLN-HLT-004 and PLN-PWR-005",
+        "section_ref": "C",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "facility_id"
+        ],
+        "missing_core": [
+          "date",
+          "score_check"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "C"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": "AST-0006 Al Sahil General Hospital and AST-0007 Al Sahil East Hospital (radio watch); AST-0011 Al Sahil Power Station (power to the network); facility plans PLN-HLT-004 and PLN-PWR-005",
+        "section_ref": "C",
+        "reason": "estimate 2; anchor elements present: facility_id; missing: date, score_check"
+      }
+    },
+    {
+      "id": "9.1",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "The Head of Emergency Communications may approve emergency spending up to AED 300,000",
+      "section_ref": "6.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The Head of Emergency Communications may approve emergency spending up to AED 300,000",
+        "section_ref": "6.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "limit",
+          "position",
+          "procurement"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "6.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "The Head of Emergency Communications may approve emergency spending up to AED 300,000",
+        "section_ref": "6.1",
+        "reason": "estimate 3; anchor elements present: limit, position, procurement; missing: none"
+      }
+    },
+    {
+      "id": "9.2",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Satellite airtime is provided under SUP-EMO-2024-05 and spare radio sets under SUP-EMO-2025-02",
+      "section_ref": "6.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Satellite airtime is provided under SUP-EMO-2024-05 and spare radio sets under SUP-EMO-2025-02",
+        "section_ref": "6.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "agreement_ref"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "4.4",
+            "6.1",
+            "B"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Satellite airtime is provided under SUP-EMO-2024-05 and spare radio sets under SUP-EMO-2025-02",
+        "section_ref": "6.1",
+        "reason": "estimate 3; anchor elements present: agreement_ref; missing: none"
+      }
+    },
+    {
+      "id": "9.3",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "The Emergency Operations Centre Information Manager keeps the radio log and decision log for 5 years",
+      "section_ref": "6.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The Emergency Operations Centre Information Manager keeps the radio log and decision log for 5 years",
+        "section_ref": "6.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "position",
+          "records",
+          "retention"
+        ],
+        "missing_core": [
+          "system"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "bm25",
+          "units": [
+            "6.1",
+            "8.1",
+            "7.2"
+          ],
+          "xref_units": [
+            "D",
+            "4.3"
+          ],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "The Emergency Operations Centre Information Manager keeps the radio log and decision log for 5 years",
+        "section_ref": "6.1",
+        "reason": "estimate 3; anchor elements present: position, records, retention; missing: system"
+      }
+    },
+    {
+      "id": "10.1",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Plan owner: Head of Emergency Communications, who keeps the plan current",
+      "section_ref": "8.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Plan owner: Head of Emergency Communications, who keeps the plan current",
+        "section_ref": "8.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "keep_current",
+          "owner",
+          "position"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "8.1"
+          ],
+          "xref_units": [
+            "D",
+            "4.3"
+          ],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Plan owner: Head of Emergency Communications, who keeps the plan current",
+        "section_ref": "8.1",
+        "reason": "estimate 3; anchor elements present: keep_current, owner, position; missing: none"
+      }
+    },
+    {
+      "id": "10.2",
+      "score": 4,
+      "judge_scores": [
+        4
+      ],
+      "score_exact": 4.0,
+      "quote": "This plan expires on 31 July 2027 and is reviewed after any Level 2 or Level 3 activation or exercise; the review log shows the last review held on 1 July 2025, as scheduled",
+      "section_ref": "8.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "This plan expires on 31 July 2027 and is reviewed after any Level 2 or Level 3 activation or exercise; the review log shows the last review held on 1 July 2025, as scheduled",
+        "section_ref": "8.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "expiry",
+          "review_log",
+          "review_trigger"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "8.1"
+          ],
+          "xref_units": [
+            "D",
+            "4.3"
+          ],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 4,
+        "quote": "This plan expires on 31 July 2027 and is reviewed after any Level 2 or Level 3 activation or exercise; the review log shows the last review held on 1 July 2025, as scheduled",
+        "section_ref": "8.1",
+        "reason": "estimate 4; anchor elements present: expiry, review_log, review_trigger; missing: none"
+      }
+    },
+    {
+      "id": "10.3",
+      "score": 2,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 2.0,
+      "quote": "Distribution by position is in Annex D",
+      "section_ref": "8.1",
+      "flags": [
+        "capped_by_cpu_heuristic:fewer than half of the anchor-3 elements found in the mapped sections"
+      ],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Distribution by position is in Annex D",
+        "section_ref": "8.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "distribution",
+          "version"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "xref",
+        "region": {
+          "mode": "heading_a2",
+          "how": "heading",
+          "units": [
+            "D"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Distribution by position is in Annex D",
+        "section_ref": "8.1",
+        "reason": "estimate 3; anchor elements present: distribution, version; missing: none; final 2 after ceiling: fewer than half of the anchor-3 elements found in the mapped sections"
+      }
+    },
+    {
+      "id": "10.4",
+      "score": 0,
+      "judge_scores": [],
+      "score_exact": 0.0,
+      "quote": null,
+      "section_ref": null,
+      "flags": [
+        "deterministic"
+      ],
+      "score_status": "deterministic",
+      "evidence": {
+        "quote": null,
+        "section_ref": null,
+        "role": "deterministic",
+        "evidence": "Only one language version is supplied (rubric scoring note 10.4)."
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": null,
+        "quote": null,
+        "section_ref": null,
+        "reason": "decided by a deterministic check: Only one language version is supplied (rubric scoring note 10.4)."
+      }
+    },
+    {
+      "id": "10.5",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "A radio roll-call exercise is held each quarter and a tabletop exercise each March with the positions in Section 4.3",
+      "section_ref": "8.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "A radio roll-call exercise is held each quarter and a tabletop exercise each March with the positions in Section 4.3",
+        "section_ref": "8.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "schedule",
+          "training"
+        ],
+        "missing_core": [
+          "position"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a2",
+          "how": "bm25",
+          "units": [
+            "8.1",
+            "4.1",
+            "4.3"
+          ],
+          "xref_units": [
+            "D"
+          ],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v11b-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "A radio roll-call exercise is held each quarter and a tabletop exercise each March with the positions in Section 4.3",
+        "section_ref": "8.1",
+        "reason": "estimate 3; anchor elements present: schedule, training; missing: position"
+      }
+    }
+  ],
+  "domain_scores": {
+    "1": 75.0,
+    "2": 75.0,
+    "3": 75.0,
+    "4": 75.0,
+    "5": 62.5,
+    "6": 75.0,
+    "7": 75.0,
+    "8": 68.75,
+    "9": 75.0,
+    "10": 60.0
+  },
+  "total": 72.0,
+  "automatic_fails": [],
+  "facility_flags": [],
+  "verdict_proposed": "Conditional",
+  "conditions": [
+    {
+      "criterion": "8.4",
+      "text": "Name each relied-on facility and check its current score",
+      "owner": null,
+      "due": null
+    },
+    {
+      "criterion": "5.3",
+      "text": "Compute the shortfall by resource type, place and time window from the inventory",
+      "owner": null,
+      "due": null
+    },
+    {
+      "criterion": "5.4",
+      "text": "Give each shortfall an owner position, a closing action and a date",
+      "owner": null,
+      "due": null
+    },
+    {
+      "criterion": "10.3",
+      "text": "Add a distribution list by position and a dated version history",
+      "owner": null,
+      "due": null
+    },
+    {
+      "criterion": "10.4",
+      "text": "Make the Arabic and English versions agree in every number, trigger and responsibility",
+      "owner": null,
+      "due": null
+    }
+  ],
+  "refusal_reasons": [],
+  "untested_assumptions": [
+    "The emergency radio network stays available on its own power for 72 hours",
+    "The operator restores core services within 24 hours in 9 cases out of 10"
+  ],
+  "review": {
+    "reviewer": null,
+    "verdict_final": null,
+    "overrides": []
+  },
+  "computed_at": "2026-09-10T11:00:00+04:00",
+  "weight_scored_4_pct": 1.0,
+  "review_flags": [
+    "domain_5_near_60.0",
+    "domain_10_near_60.0",
+    "criterion_10.3:capped_by_cpu_heuristic:fewer than half of the anchor-3 elements found in the mapped sections"
+  ],
+  "language_assessed": "en",
+  "cpu_context": {
+    "hazard_forecastable": null,
+    "relies_on_outside_help": null
+  },
+  "caps_applied": {
+    "5.3": [
+      2,
+      "fewer than half of the anchor-3 elements found in the mapped sections",
+      "cpu_heuristic"
+    ],
+    "8.4": [
+      2,
+      "fewer than half of the anchor-3 elements found in the mapped sections",
+      "cpu_heuristic"
+    ],
+    "10.3": [
+      2,
+      "fewer than half of the anchor-3 elements found in the mapped sections",
+      "cpu_heuristic"
+    ]
+  },
+  "evidence_coverage": {
+    "supporting": 43,
+    "closest_passage_showing_gap": 0,
+    "absent": 0,
+    "no_supporting_evidence": 0,
+    "deterministic": 1,
+    "quote_rejected": 0
+  },
+  "experimental_schema": "cpu_single_judge_scorecard/1.0",
+  "assessment_profile": "STRICT_RELEASE_SINGLE",
+  "provenance": {
+    "rubric_sha256": "sha256:5446a5789ed1e744784842bfb1c35fc1b3ca7b1256a0d81ec61a856e994d391c",
+    "plan_sha256": {
+      "en": "sha256:05fd375a33d68a7d1118169adc8a87eaf4a5f5fb35897ce14c6886b4adef68fd"
+    },
+    "code_sha256": "sha256:615e00a9c97cbca31eddec8ee3a4e0cc9de21b911c0240ccd1fe3bb9f55f4d59",
+    "competition_eligibility": "NOT ELIGIBLE: this release intentionally uses one classical CPU model family. It does not satisfy the brief's mandatory two-independent-family requirement unless the organisers grant an explicit exception."
+  },
+  "experimental_schema_check": {
+    "id": "cpu_single_judge_scorecard/1.0",
+    "valid": true,
+    "errors": []
+  },
+  "scorecard_schema_check": {
+    "valid": false,
+    "errors": [
+      "[{'model': 'v11b-strict (ordinal, C=0.1)', 'family': 'cpu:linear-ordinal-logistic (scikit-learn)', 'local': True, 'fitted_independently': True, 'sampling_temperature': 'not_applicable (deterministic CPU estimator; no sampling, no API call)', 'artifact_sha256': 'sha256:659d105080e2a861c5e6bd39e97747bcdc55a631e0c0d6f4751b83cd0e2fb3e2'}] is too short"
+    ],
+    "note": "the UNCHANGED official schema; a genuine one-judge record cannot satisfy its minimum of two judges"
+  }
+}

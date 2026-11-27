@@ -1,0 +1,66 @@
+{
+  "seed": 20261115,
+  "method": "enumerate all 6/6 splits; keep balanced; seeded choice",
+  "n_valid_candidates": 192,
+  "constraints": [
+    "verdict counts",
+    "bilingual",
+    "refused-by-auto-fail-only",
+    "drafted_by_model"
+  ],
+  "groups": "one group per plan_id (language versions stay together); audit max 5-gram Jaccard 0.063",
+  "development": [
+    "PLN-AIR-014",
+    "PLN-FLD-011",
+    "PLN-FOG-019",
+    "PLN-OIL-020",
+    "PLN-PRT-013",
+    "PLN-SND-021"
+  ],
+  "locked": [
+    "PLN-CHM-012",
+    "PLN-EPI-016",
+    "PLN-FUE-018",
+    "PLN-PMP-015",
+    "PLN-SEI-017",
+    "PLN-TEL-022"
+  ],
+  "gold_scores_sha256": "sha256:699b5d75a50d39b4f7d6777b42bdbb39cf143029e782a2f865712fb5fb173b7c",
+  "plan_file_sha256": {
+    "plans/PLN-FLD-011.en.json": "sha256:faf81e60a82c169cb2fc57f6f7b4abc0ad252ce1cf8243eaca6672b9fafdafaa",
+    "plans/PLN-CHM-012.en.json": "sha256:738578352a62b8e3fb7229739498dd211eb2b69cc93958254e706973610ba77b",
+    "plans/PLN-PRT-013.en.json": "sha256:a1be233695f90cfd61c83ad015a3dfbaab3cf7f8764e02f0147cc3f6c94d11dd",
+    "plans/PLN-AIR-014.en.json": "sha256:8b632bb43873ae4f719c0aaa323203392f959b6448c9083517ee938381cc2b93",
+    "plans/PLN-AIR-014.ar.json": "sha256:cff8a0aad52ac65615672b6ed4ee2777133668b8833d5c0fe88f7cb2cbad5db1",
+    "plans/PLN-PMP-015.en.json": "sha256:cf2acdcc9ec33e9db5b2f3b5ffce3923b6924c6c97899b03f518503b4716e938",
+    "plans/PLN-EPI-016.en.json": "sha256:ace5e038a4f834269402d26f79afd8e06ef99bae1c93a4a63117bcc8406deba7",
+    "plans/PLN-SEI-017.en.json": "sha256:2698a0fc25b3f08c07eabff98263f6ba6ef60feb9162ac776ea2db03e7ccc6cf",
+    "plans/PLN-SEI-017.ar.json": "sha256:d6ec8a5f2826cc42535af47a0a111af5f4dfae3f60122b50dfb9f5fecf4a21a9",
+    "plans/PLN-FUE-018.en.json": "sha256:4214eb9afd3bf4f1b21423586990934c414fe441b5a6a6005370ecd7dbe7b1cd",
+    "plans/PLN-FOG-019.en.json": "sha256:a07b206968e46a27dc4aab012cfe7d7274c0af5a684b164aed2f36d0fcd26b4d",
+    "plans/PLN-OIL-020.en.json": "sha256:4fb22487cc995b6e376d3baf7a39bcda9af4d2764537f997ff2bd91b2e8282b3",
+    "plans/PLN-OIL-020.ar.json": "sha256:95e9f8303084b3753ea0942ccdd952ce82dc95fddaae005911d135065b6147f2",
+    "plans/PLN-SND-021.en.json": "sha256:b7397d6fde7d9071e1ead15c9af2b792c37132619a31d221a7f9fd3e5ff52c21",
+    "plans/PLN-TEL-022.en.json": "sha256:05fd375a33d68a7d1118169adc8a87eaf4a5f5fb35897ce14c6886b4adef68fd"
+  },
+  "always_development": [
+    "PLN-WTR-001 (reference worked example)",
+    "PLN-HEAT-002 and its 10 planted-defect copies"
+  ],
+  "stratum_counts": {
+    "development": {
+      "Pass": 1,
+      "Conditional": 2,
+      "Refused": 3,
+      "bilingual": 2,
+      "refused_by_auto_fail_only": 1
+    },
+    "locked": {
+      "Pass": 1,
+      "Conditional": 3,
+      "Refused": 2,
+      "bilingual": 1,
+      "refused_by_auto_fail_only": 1
+    }
+  }
+}

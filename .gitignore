@@ -1,0 +1,41 @@
+# Local Python environment and caches (run_demo.ps1 recreates them)
+/.venv/
+/.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Assessments you make yourself with run_demo.ps1 -Plan (the submitted results are tracked)
+/results/assessments/
+/results/runs/
+
+# Editors, OS and AI-tool settings
+.vscode/
+.idea/
+.claude/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Credentials and personal configuration (never commit)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+credentials*.json
+secrets*.json
+
+# Packaging and scratch output
+*.zip
+*.tmp
+*.bak
+
+# Reproducible live-review examples and terminal logs are not submission decisions
+/results/water_plan_demo/*.DEMO-reviewed.*
+/results/water_plan_demo/review_log.jsonl
+/results/water_plan_demo/demo_transcript.txt
+/results/water_plan_demo/provenance.json

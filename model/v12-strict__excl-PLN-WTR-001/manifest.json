@@ -1,0 +1,51 @@
+{
+ "config": {
+  "name": "v12-strict",
+  "model": "ordinal",
+  "C": 0.1,
+  "caps": [
+   "key",
+   "coverage",
+   "count",
+   "sequence",
+   "eligibility",
+   "anchor2"
+  ],
+  "prior_mode": "crossfit",
+  "mode": "heading_a3",
+  "profile": "STRICT_RELEASE_SINGLE"
+ },
+ "engine": "cpu-1.2.1",
+ "feature_version": "feat-13",
+ "evidence_version": "ev-9",
+ "training_groups": [
+  "PLN-AIR-014",
+  "PLN-FLD-011",
+  "PLN-FOG-019",
+  "PLN-OIL-020",
+  "PLN-PRT-013",
+  "PLN-SND-021"
+ ],
+ "label_sources": {
+  "PLN-AIR-014": "gold_development",
+  "PLN-FLD-011": "gold_development",
+  "PLN-FOG-019": "gold_development",
+  "PLN-OIL-020": "gold_development",
+  "PLN-PRT-013": "gold_development",
+  "PLN-SND-021": "gold_development"
+ },
+ "labels_sha": "e97ef312431492c8",
+ "n_training_rows": 259,
+ "artifact_sha256": "sha256:e14966979e24bbf97c1fbfdc4b20c8eb4b33ac9ef8481e72d571047a5c6791d2",
+ "code_sha256": "sha256:987dab55f4a487ab9f57e810c445a7768b0476eeddbd0beda62e178137bb8966",
+ "rubric_sha256": "sha256:5446a5789ed1e744784842bfb1c35fc1b3ca7b1256a0d81ec61a856e994d391c",
+ "python": "3.13.14",
+ "sklearn": "1.6.1",
+ "numpy": "2.2.6",
+ "fit_seconds": 0.14,
+ "created_utc": "2026-11-21T08:30:19+00:00",
+ "excluded_groups": [
+  "PLN-WTR-001"
+ ],
+ "purpose": "held-out artifact: PLN-WTR-001 excluded (demonstration of that plan; NOT independent validation, the plan informed development)"
+}

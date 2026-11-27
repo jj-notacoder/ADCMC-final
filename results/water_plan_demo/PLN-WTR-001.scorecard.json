@@ -1,0 +1,2313 @@
+{
+  "assessment_type": "cpu_experimental",
+  "official_scorecard": false,
+  "competition_panel_compliance": "Draft for a human reviewer. The marks come from one trained scoring model; the brief asks for two independent model families, so this entry counts only if the organisers accept a single model.",
+  "plan_id": "PLN-WTR-001",
+  "plan_version": "0.9-review",
+  "rubric_version": "1.0",
+  "run_id": "CPU-e14966979e24-PLN-WTR-001",
+  "judges": [
+    {
+      "model": "v12-strict (ordinal, C=0.1)",
+      "family": "cpu:linear-ordinal-logistic (scikit-learn)",
+      "local": true,
+      "fitted_independently": true,
+      "sampling_temperature": "not_applicable (deterministic CPU estimator; no sampling, no API call)",
+      "artifact_sha256": "sha256:e14966979e24bbf97c1fbfdc4b20c8eb4b33ac9ef8481e72d571047a5c6791d2"
+    }
+  ],
+  "estimator": {
+    "method": "cpu: deterministic checks + evidence facets + ordinal",
+    "configuration": "v12-strict",
+    "engine": "cpu-1.2.1",
+    "feature_version": "feat-13",
+    "evidence_version": "ev-9",
+    "artifact_sha256": "sha256:e14966979e24bbf97c1fbfdc4b20c8eb4b33ac9ef8481e72d571047a5c6791d2",
+    "training_groups": [
+      "PLN-AIR-014",
+      "PLN-FLD-011",
+      "PLN-FOG-019",
+      "PLN-OIL-020",
+      "PLN-PRT-013",
+      "PLN-SND-021"
+    ],
+    "excluded_groups": [
+      "PLN-WTR-001"
+    ],
+    "family": null,
+    "local": true,
+    "uncertainty": "raw class probabilities are not calibrated confidence; development grouped-CV metrics are in EXPERIMENTS.md",
+    "plan_in_training_groups": false
+  },
+  "criteria": [
+    {
+      "id": "1.1",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "This plan is issued under Madinat Al Sahil Emergency Management Regulation No. 4 of 2022, Article 12 (power to activate emergency plans) and Article 17 (power to requisition water transport), both held by the Emergency Management Office, and under Water Utility Operating Regulation No. 2 of 2019, Article 8 (power to restrict non-essential water use), held by the Water Utility",
+      "section_ref": "1.3",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "This plan is issued under Madinat Al Sahil Emergency Management Regulation No. 4 of 2022, Article 12 (power to activate emergency plans) and Article 17 (power to requisition water transport), both held by the Emergency Management Office, and under Water Utility Operating Regulation No. 2 of 2019, Article 8 (power to restrict non-essential water use), held by the Water Utility",
+        "section_ref": "1.3",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "legal",
+          "organisation"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "1.3"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "This plan is issued under Madinat Al Sahil Emergency Management Regulation No. 4 of 2022, Article 12 (power to activate emergency plans) and Article 17 (power to requisition water transport), both held by the Emergency Management Office, and under Water Utility Operating Regulation No. 2 of 2019, Article 8 (power to restrict non-essential water use), held by the Water Utility",
+        "section_ref": "1.3",
+        "reason": "estimate 3; anchor elements present: legal, organisation; missing: none"
+      }
+    },
+    {
+      "id": "1.2",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Binding standards: the national emergency management standard, 2024 edition, which binds every entity in this plan; and the national drinking-water quality standard, 2023 edition, which binds the Water Utility and every tanker operator",
+      "section_ref": "1.3",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Binding standards: the national emergency management standard, 2024 edition, which binds every entity in this plan; and the national drinking-water quality standard, 2023 edition, which binds the Water Utility and every tanker operator",
+        "section_ref": "1.3",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "binds",
+          "edition",
+          "standard"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "1.3"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Binding standards: the national emergency management standard, 2024 edition, which binds every entity in this plan; and the national drinking-water quality standard, 2023 edition, which binds the Water Utility and every tanker operator",
+        "section_ref": "1.3",
+        "reason": "estimate 3; anchor elements present: binds, edition, standard; missing: none"
+      }
+    },
+    {
+      "id": "1.3",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "The Emergency Management Office legal adviser reviewed both instruments for this plan on 14 May 2026",
+      "section_ref": "1.3",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The Emergency Management Office legal adviser reviewed both instruments for this plan on 14 May 2026",
+        "section_ref": "1.3",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "position"
+        ],
+        "missing_core": [
+          "delegate",
+          "level"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "1.3"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "The Emergency Management Office legal adviser reviewed both instruments for this plan on 14 May 2026",
+        "section_ref": "1.3",
+        "reason": "estimate 3; anchor elements present: position; missing: delegate, level"
+      }
+    },
+    {
+      "id": "1.4",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Area: the whole municipal area of Madinat Al Sahil, 14 districts covering 410 km²",
+      "section_ref": "1.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Area: the whole municipal area of Madinat Al Sahil, 14 districts covering 410 km²",
+        "section_ref": "1.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "area",
+          "quantity"
+        ],
+        "missing_core": [
+          "population",
+          "time_frame"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "1.1",
+            "1.2"
+          ],
+          "xref_units": [
+            "2",
+            "3.5",
+            "4.2",
+            "7.3"
+          ],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Area: the whole municipal area of Madinat Al Sahil, 14 districts covering 410 km²",
+        "section_ref": "1.2",
+        "reason": "estimate 3; anchor elements present: area, quantity; missing: population, time_frame"
+      }
+    },
+    {
+      "id": "1.5",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "a) Demand is 450,000 m³ per day against a plant capacity of 500,000 m³ per day",
+      "section_ref": "1.4",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "a) Demand is 450,000 m³ per day against a plant capacity of 500,000 m³ per day",
+        "section_ref": "1.4",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "assumption",
+          "quantity"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "1.4"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "a) Demand is 450,000 m³ per day against a plant capacity of 500,000 m³ per day",
+        "section_ref": "1.4",
+        "reason": "estimate 3; anchor elements present: assumption, quantity; missing: none"
+      }
+    },
+    {
+      "id": "2.1",
+      "score": 4,
+      "judge_scores": [
+        4
+      ],
+      "score_exact": 4.0,
+      "quote": "The risk is rated High, and the tolerable interruption to household supply is no more than 72 hours; the targets in Section 2 are set from this tolerance",
+      "section_ref": "1.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The risk is rated High, and the tolerable interruption to household supply is no more than 72 hours; the targets in Section 2 are set from this tolerance",
+        "section_ref": "1.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "quantity"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "1.1",
+            "1.2"
+          ],
+          "xref_units": [
+            "2",
+            "3.5",
+            "4.2",
+            "7.3"
+          ],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 4,
+        "quote": "The risk is rated High, and the tolerable interruption to household supply is no more than 72 hours; the targets in Section 2 are set from this tolerance",
+        "section_ref": "1.1",
+        "reason": "estimate 4; anchor elements present: quantity; missing: none"
+      }
+    },
+    {
+      "id": "2.2",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "The reference scenario unfolds in four phases: Watch, from the first detection of an algal bloom, usually 1 to 3 days before it reaches the intake; reduced production, lasting up to 24 hours while storage is drawn down; severe shortage, from the time storage falls below 4 hours, which becomes protracted if the plant cannot restart within 7 days; and recovery, lasting about 72 hours after the plant restarts",
+      "section_ref": "1.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The reference scenario unfolds in four phases: Watch, from the first detection of an algal bloom, usually 1 to 3 days before it reaches the intake; reduced production, lasting up to 24 hours while storage is drawn down; severe shortage, from the time storage falls below 4 hours, which becomes protracted if the plant cannot restart within 7 days; and recovery, lasting about 72 hours after the plant restarts",
+        "section_ref": "1.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "duration",
+          "phase",
+          "transition"
+        ],
+        "missing_core": [],
+        "hedged": true,
+        "negated": true,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "1.2",
+            "3.2",
+            "3.3",
+            "3.4",
+            "3.5"
+          ],
+          "xref_units": [
+            "4.2",
+            "7.3",
+            "B"
+          ],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "The reference scenario unfolds in four phases: Watch, from the first detection of an algal bloom, usually 1 to 3 days before it reaches the intake; reduced production, lasting up to 24 hours while storage is drawn down; severe shortage, from the time storage falls below 4 hours, which becomes protracted if the plant cannot restart within 7 days; and recovery, lasting about 72 hours after the plant restarts",
+        "section_ref": "1.2",
+        "reason": "estimate 3; anchor elements present: duration, phase, transition; missing: none"
+      }
+    },
+    {
+      "id": "2.3",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "The risk is rated High, and the tolerable interruption to household supply is no more than 72 hours; the targets in Section 2 are set from this tolerance",
+      "section_ref": "1.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The risk is rated High, and the tolerable interruption to household supply is no more than 72 hours; the targets in Section 2 are set from this tolerance",
+        "section_ref": "1.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "quantity",
+          "rating",
+          "tolerable"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "1.1",
+            "1.2",
+            "2"
+          ],
+          "xref_units": [
+            "3.5",
+            "4.2",
+            "7.3"
+          ],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "The risk is rated High, and the tolerable interruption to household supply is no more than 72 hours; the targets in Section 2 are set from this tolerance",
+        "section_ref": "1.1",
+        "reason": "estimate 3; anchor elements present: quantity, rating, tolerable; missing: none"
+      }
+    },
+    {
+      "id": "2.4",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Knock-on hazards covered by this plan are: extreme heat raising demand by up to 10%, handled by the Water Utility Incident Commander through the conservation messages in Section 7.3; loss of one power feed, handled by the Electricity Company Grid Control Manager under Section 4.2; and contamination from low network pressure, handled by the Public Health Duty Director through the sampling in Section 3.5",
+      "section_ref": "1.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Knock-on hazards covered by this plan are: extreme heat raising demand by up to 10%, handled by the Water Utility Incident Commander through the conservation messages in Section 7.3; loss of one power feed, handled by the Electricity Company Grid Control Manager under Section 4.2; and contamination from low network pressure, handled by the Public Health Duty Director through the sampling in Section 3.5",
+        "section_ref": "1.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "knockon",
+          "position"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "1.1",
+            "1.2"
+          ],
+          "xref_units": [
+            "2",
+            "3.5",
+            "4.2",
+            "7.3"
+          ],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Knock-on hazards covered by this plan are: extreme heat raising demand by up to 10%, handled by the Water Utility Incident Commander through the conservation messages in Section 7.3; loss of one power feed, handled by the Electricity Company Grid Control Manager under Section 4.2; and contamination from low network pressure, handled by the Public Health Duty Director through the sampling in Section 3.5",
+        "section_ref": "1.2",
+        "reason": "estimate 3; anchor elements present: knockon, position; missing: none"
+      }
+    },
+    {
+      "id": "3.1",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Level 1 opens the Water Utility operations room and raises intake sampling to hourly",
+      "section_ref": "3.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Level 1 opens the Water Utility operations room and raises intake sampling to hourly",
+        "section_ref": "3.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "activates",
+          "level"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "3.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Level 1 opens the Water Utility operations room and raises intake sampling to hourly",
+        "section_ref": "3.1",
+        "reason": "estimate 3; anchor elements present: activates, level; missing: none"
+      }
+    },
+    {
+      "id": "3.2",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Level 2 is declared when treated-water storage falls below 12 hours of demand",
+      "section_ref": "3.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Level 2 is declared when treated-water storage falls below 12 hours of demand",
+        "section_ref": "3.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "level",
+          "trigger_quant"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "3.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Level 2 is declared when treated-water storage falls below 12 hours of demand",
+        "section_ref": "3.1",
+        "reason": "estimate 3; anchor elements present: level, trigger_quant; missing: none"
+      }
+    },
+    {
+      "id": "3.3",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Level 1 (Watch) is declared by the Water Utility duty manager when an algal bloom is detected within 20 km of the intake",
+      "section_ref": "3.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Level 1 (Watch) is declared by the Water Utility duty manager when an algal bloom is detected within 20 km of the intake",
+        "section_ref": "3.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "declare",
+          "level",
+          "position"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "3.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Level 1 (Watch) is declared by the Water Utility duty manager when an algal bloom is detected within 20 km of the intake",
+        "section_ref": "3.1",
+        "reason": "estimate 3; anchor elements present: declare, level, position; missing: none"
+      }
+    },
+    {
+      "id": "3.4",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "The Incident Commander sends a situation report to the Emergency Operations Centre every 6 hours through the city crisis information system",
+      "section_ref": "7.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The Incident Commander sends a situation report to the Emergency Operations Centre every 6 hours through the city crisis information system",
+        "section_ref": "7.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "channel",
+          "recipients",
+          "timing"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "3.1",
+            "7.2"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "The Incident Commander sends a situation report to the Emergency Operations Centre every 6 hours through the city crisis information system",
+        "section_ref": "7.2",
+        "reason": "estimate 3; anchor elements present: channel, recipients, timing; missing: none"
+      }
+    },
+    {
+      "id": "3.5",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "The Emergency Management Office National Liaison Officer is the link to the national emergency authority",
+      "section_ref": "5.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The Emergency Management Office National Liaison Officer is the link to the national emergency authority",
+        "section_ref": "5.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "national",
+          "position"
+        ],
+        "missing_core": [
+          "trigger_quant"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "3.1",
+            "5.2"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "The Emergency Management Office National Liaison Officer is the link to the national emergency authority",
+        "section_ref": "5.2",
+        "reason": "estimate 3; anchor elements present: national, position; missing: trigger_quant"
+      }
+    },
+    {
+      "id": "4.1",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "At Level 1 the Water Utility duty manager leads; from Level 2 the Water Utility Incident Commander, a role held by the Director of Water Operations, leads the response",
+      "section_ref": "4.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "At Level 1 the Water Utility duty manager leads; from Level 2 the Water Utility Incident Commander, a role held by the Director of Water Operations, leads the response",
+        "section_ref": "4.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "lead",
+          "position"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "4.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "At Level 1 the Water Utility duty manager leads; from Level 2 the Water Utility Incident Commander, a role held by the Director of Water Operations, leads the response",
+        "section_ref": "4.1",
+        "reason": "estimate 3; anchor elements present: lead, position; missing: none"
+      }
+    },
+    {
+      "id": "4.2",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Madinat Al Sahil Emergency Management Office: opens and runs the Emergency Operations Centre within 1 hour of Level 2 and coordinates all entities",
+      "section_ref": "4.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Madinat Al Sahil Emergency Management Office: opens and runs the Emergency Operations Centre within 1 hour of Level 2 and coordinates all entities",
+        "section_ref": "4.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "organisation",
+          "timing"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "4.2"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Madinat Al Sahil Emergency Management Office: opens and runs the Emergency Operations Centre within 1 hour of Level 2 and coordinates all entities",
+        "section_ref": "4.2",
+        "reason": "estimate 3; anchor elements present: organisation, timing; missing: none"
+      }
+    },
+    {
+      "id": "4.3",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Every role in this plan is held by a position, with a named deputy: Plant Manager, AST-0001 (deputy: Shift Operations Superintendent); Water Utility duty manager (deputy: Senior Control Room Engineer); Water Utility Incident Commander (deputy: Deputy Director of Water Operations); Water Utility Distribution Manager (deputy: Tanker Operations Supervisor); Water Utility Head of Communications (deputy: Media Relations Officer); Emergency Operations Centre Manager (deputy: Duty Emergency Planning Officer); Emergency Operations Centre Logistics Cell Lead (deputy: Logistics Officer); Public Health Duty Director, Health Authority (deputy: Environmental Health Manager); Grid Control Manager, Electricity Company (deputy: Shift Grid Controller); Traffic Operations Commander, Police (deputy: Duty Traffic Officer); Duty Station Officer, Civil Defence (deputy: Assistant Station Officer",
+      "section_ref": "4.3",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Every role in this plan is held by a position, with a named deputy: Plant Manager, AST-0001 (deputy: Shift Operations Superintendent); Water Utility duty manager (deputy: Senior Control Room Engineer); Water Utility Incident Commander (deputy: Deputy Director of Water Operations); Water Utility Distribution Manager (deputy: Tanker Operations Supervisor); Water Utility Head of Communications (deputy: Media Relations Officer); Emergency Operations Centre Manager (deputy: Duty Emergency Planning Officer); Emergency Operations Centre Logistics Cell Lead (deputy: Logistics Officer); Public Health Duty Director, Health Authority (deputy: Environmental Health Manager); Grid Control Manager, Electricity Company (deputy: Shift Grid Controller); Traffic Operations Commander, Police (deputy: Duty Traffic Officer); Duty Station Officer, Civil Defence (deputy: Assistant Station Officer",
+        "section_ref": "4.3",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "position"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "4.3"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Every role in this plan is held by a position, with a named deputy: Plant Manager, AST-0001 (deputy: Shift Operations Superintendent); Water Utility duty manager (deputy: Senior Control Room Engineer); Water Utility Incident Commander (deputy: Deputy Director of Water Operations); Water Utility Distribution Manager (deputy: Tanker Operations Supervisor); Water Utility Head of Communications (deputy: Media Relations Officer); Emergency Operations Centre Manager (deputy: Duty Emergency Planning Officer); Emergency Operations Centre Logistics Cell Lead (deputy: Logistics Officer); Public Health Duty Director, Health Authority (deputy: Environmental Health Manager); Grid Control Manager, Electricity Company (deputy: Shift Grid Controller); Traffic Operations Commander, Police (deputy: Duty Traffic Officer); Duty Station Officer, Civil Defence (deputy: Assistant Station Officer",
+        "section_ref": "4.3",
+        "reason": "estimate 3; anchor elements present: position; missing: none"
+      }
+    },
+    {
+      "id": "4.4",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Every role in this plan is held by a position, with a named deputy: Plant Manager, AST-0001 (deputy: Shift Operations Superintendent); Water Utility duty manager (deputy: Senior Control Room Engineer); Water Utility Incident Commander (deputy: Deputy Director of Water Operations); Water Utility Distribution Manager (deputy: Tanker Operations Supervisor); Water Utility Head of Communications (deputy: Media Relations Officer); Emergency Operations Centre Manager (deputy: Duty Emergency Planning Officer); Emergency Operations Centre Logistics Cell Lead (deputy: Logistics Officer); Public Health Duty Director, Health Authority (deputy: Environmental Health Manager); Grid Control Manager, Electricity Company (deputy: Shift Grid Controller); Traffic Operations Commander, Police (deputy: Duty Traffic Officer); Duty Station Officer, Civil Defence (deputy: Assistant Station Officer",
+      "section_ref": "4.3",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Every role in this plan is held by a position, with a named deputy: Plant Manager, AST-0001 (deputy: Shift Operations Superintendent); Water Utility duty manager (deputy: Senior Control Room Engineer); Water Utility Incident Commander (deputy: Deputy Director of Water Operations); Water Utility Distribution Manager (deputy: Tanker Operations Supervisor); Water Utility Head of Communications (deputy: Media Relations Officer); Emergency Operations Centre Manager (deputy: Duty Emergency Planning Officer); Emergency Operations Centre Logistics Cell Lead (deputy: Logistics Officer); Public Health Duty Director, Health Authority (deputy: Environmental Health Manager); Grid Control Manager, Electricity Company (deputy: Shift Grid Controller); Traffic Operations Commander, Police (deputy: Duty Traffic Officer); Duty Station Officer, Civil Defence (deputy: Assistant Station Officer",
+        "section_ref": "4.3",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "alternate",
+          "position"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "4.3"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Every role in this plan is held by a position, with a named deputy: Plant Manager, AST-0001 (deputy: Shift Operations Superintendent); Water Utility duty manager (deputy: Senior Control Room Engineer); Water Utility Incident Commander (deputy: Deputy Director of Water Operations); Water Utility Distribution Manager (deputy: Tanker Operations Supervisor); Water Utility Head of Communications (deputy: Media Relations Officer); Emergency Operations Centre Manager (deputy: Duty Emergency Planning Officer); Emergency Operations Centre Logistics Cell Lead (deputy: Logistics Officer); Public Health Duty Director, Health Authority (deputy: Environmental Health Manager); Grid Control Manager, Electricity Company (deputy: Shift Grid Controller); Traffic Operations Commander, Police (deputy: Duty Traffic Officer); Duty Station Officer, Civil Defence (deputy: Assistant Station Officer",
+        "section_ref": "4.3",
+        "reason": "estimate 3; anchor elements present: alternate, position; missing: none"
+      }
+    },
+    {
+      "id": "4.5",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "The Water Utility Incident Commander may commit Water Utility tankers, mobile pumps and bottled-water stock without limit, and contracted tankers up to the spending limit in Section 6.1",
+      "section_ref": "4.4",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The Water Utility Incident Commander may commit Water Utility tankers, mobile pumps and bottled-water stock without limit, and contracted tankers up to the spending limit in Section 6.1",
+        "section_ref": "4.4",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "commit",
+          "limit",
+          "position"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": true,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "4.4",
+            "5.2",
+            "B"
+          ],
+          "xref_units": [
+            "6.1"
+          ],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "The Water Utility Incident Commander may commit Water Utility tankers, mobile pumps and bottled-water stock without limit, and contracted tankers up to the spending limit in Section 6.1",
+        "section_ref": "4.4",
+        "reason": "estimate 3; anchor elements present: commit, limit, position; missing: none"
+      }
+    },
+    {
+      "id": "5.1",
+      "score": 4,
+      "judge_scores": [
+        4
+      ],
+      "score_exact": 4.0,
+      "quote": "Tanker delivery: 42,000 m³ per day from day 2 (inventory records RES-0417 to RES-0420",
+      "section_ref": "B",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Tanker delivery: 42,000 m³ per day from day 2 (inventory records RES-0417 to RES-0420",
+        "section_ref": "B",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "quantity",
+          "resource_ref",
+          "resource_ref"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "4.4",
+            "6.2",
+            "B"
+          ],
+          "xref_units": [
+            "6.1"
+          ],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 4,
+        "quote": "Tanker delivery: 42,000 m³ per day from day 2 (inventory records RES-0417 to RES-0420",
+        "section_ref": "B",
+        "reason": "estimate 4; anchor elements present: quantity, resource_ref, resource_ref; missing: none"
+      }
+    },
+    {
+      "id": "5.2",
+      "score": 2,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 2.0,
+      "quote": "Need at Level 3: about 50,000 m³ per day by tanker, leaving a shortfall of about 8,000 m³ per day",
+      "section_ref": "B",
+      "flags": [
+        "capped_by_code_arithmetic:a claimed quantity exceeds the cited inventory records (availability overstated)"
+      ],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Need at Level 3: about 50,000 m³ per day by tanker, leaving a shortfall of about 8,000 m³ per day",
+        "section_ref": "B",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "need",
+          "shortfall"
+        ],
+        "missing_core": [
+          "available"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "4.4",
+            "6.2",
+            "B"
+          ],
+          "xref_units": [
+            "6.1"
+          ],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Need at Level 3: about 50,000 m³ per day by tanker, leaving a shortfall of about 8,000 m³ per day",
+        "section_ref": "B",
+        "reason": "estimate 3; anchor elements present: need, shortfall; missing: available; final 2 after ceiling: a claimed quantity exceeds the cited inventory records (availability overstated)"
+      }
+    },
+    {
+      "id": "5.3",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Need at Level 3: about 50,000 m³ per day by tanker, leaving a shortfall of about 8,000 m³ per day",
+      "section_ref": "B",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Need at Level 3: about 50,000 m³ per day by tanker, leaving a shortfall of about 8,000 m³ per day",
+        "section_ref": "B",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "quantity",
+          "shortfall",
+          "shortfall"
+        ],
+        "missing_core": [
+          "phase"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "4.4",
+            "6.2",
+            "B"
+          ],
+          "xref_units": [
+            "6.1"
+          ],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Need at Level 3: about 50,000 m³ per day by tanker, leaving a shortfall of about 8,000 m³ per day",
+        "section_ref": "B",
+        "reason": "estimate 3; anchor elements present: quantity, shortfall, shortfall; missing: phase"
+      }
+    },
+    {
+      "id": "5.4",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Tanker supply comes from the Water Utility fleet and from Al Sahil Haulage Company under supply agreement SUP-WU-2024-11, valid until 31 December 2027",
+      "section_ref": "6.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Tanker supply comes from the Water Utility fleet and from Al Sahil Haulage Company under supply agreement SUP-WU-2024-11, valid until 31 December 2027",
+        "section_ref": "6.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "agreement_ref",
+          "date"
+        ],
+        "missing_core": [
+          "closing_action",
+          "position",
+          "shortfall"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "4.4",
+            "6.2",
+            "B"
+          ],
+          "xref_units": [
+            "6.1"
+          ],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Tanker supply comes from the Water Utility fleet and from Al Sahil Haulage Company under supply agreement SUP-WU-2024-11, valid until 31 December 2027",
+        "section_ref": "6.2",
+        "reason": "estimate 3; anchor elements present: agreement_ref, date; missing: closing_action, position, shortfall"
+      }
+    },
+    {
+      "id": "6.1",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "A coordination meeting chaired by the Emergency Operations Centre Manager meets every 6 hours, attended by the Water Utility Incident Commander, the Public Health Duty Director, the Electricity Company Grid Control Manager, the Police Traffic Operations Commander and the Civil Defence Duty Station Officer",
+      "section_ref": "5.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "A coordination meeting chaired by the Emergency Operations Centre Manager meets every 6 hours, attended by the Water Utility Incident Commander, the Public Health Duty Director, the Electricity Company Grid Control Manager, the Police Traffic Operations Commander and the Civil Defence Duty Station Officer",
+        "section_ref": "5.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "coordination",
+          "position",
+          "timing"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "5.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "A coordination meeting chaired by the Emergency Operations Centre Manager meets every 6 hours, attended by the Water Utility Incident Commander, the Public Health Duty Director, the Electricity Company Grid Control Manager, the Police Traffic Operations Commander and the Civil Defence Duty Station Officer",
+        "section_ref": "5.1",
+        "reason": "estimate 3; anchor elements present: coordination, position, timing; missing: none"
+      }
+    },
+    {
+      "id": "6.2",
+      "score": 4,
+      "judge_scores": [
+        4
+      ],
+      "score_exact": 4.0,
+      "quote": "In exercise SAHIL WATER 2025, held on 18 November 2025, the satellite phone backup was tested between the plant, the Water Utility operations room and the Emergency Operations Centre and worked on every link",
+      "section_ref": "7.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "In exercise SAHIL WATER 2025, held on 18 November 2025, the satellite phone backup was tested between the plant, the Water Utility operations room and the Emergency Operations Centre and worked on every link",
+        "section_ref": "7.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "backup",
+          "channel",
+          "validated_ev"
+        ],
+        "missing_core": [
+          "timing"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "7.1",
+            "7.2"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 4,
+        "quote": "In exercise SAHIL WATER 2025, held on 18 November 2025, the satellite phone backup was tested between the plant, the Water Utility operations room and the Emergency Operations Centre and worked on every link",
+        "section_ref": "7.2",
+        "reason": "estimate 4; anchor elements present: backup, channel, validated_ev; missing: timing"
+      }
+    },
+    {
+      "id": "6.3",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Pre-scripted media lines for each level are held in the Water Utility communications toolkit: Level 2, \"Use water only for essential needs\"; Level 3, \"Collect drinking water from the nearest filling point listed on the city website",
+      "section_ref": "7.3",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Pre-scripted media lines for each level are held in the Water Utility communications toolkit: Level 2, \"Use water only for essential needs\"; Level 3, \"Collect drinking water from the nearest filling point listed on the city website",
+        "section_ref": "7.3",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "channel",
+          "media_lines",
+          "warning"
+        ],
+        "missing_core": [
+          "declare"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "7.3"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Pre-scripted media lines for each level are held in the Water Utility communications toolkit: Level 2, \"Use water only for essential needs\"; Level 3, \"Collect drinking water from the nearest filling point listed on the city website",
+        "section_ref": "7.3",
+        "reason": "estimate 3; anchor elements present: channel, media_lines, warning; missing: declare"
+      }
+    },
+    {
+      "id": "6.4",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": "The Health Authority will contact vulnerable people where possible",
+      "section_ref": "7.4",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The Health Authority will contact vulnerable people where possible",
+        "section_ref": "7.4",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "vulnerable"
+        ],
+        "missing_core": [
+          "languages",
+          "position"
+        ],
+        "hedged": true,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "7.4"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": "The Health Authority will contact vulnerable people where possible",
+        "section_ref": "7.4",
+        "reason": "estimate 2; anchor elements present: vulnerable; missing: languages, position"
+      }
+    },
+    {
+      "id": "6.5",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "From Level 2, the National Liaison Officer sends a situation report to the national emergency authority duty desk every 12 hours and joins its coordination calls",
+      "section_ref": "5.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "From Level 2, the National Liaison Officer sends a situation report to the national emergency authority duty desk every 12 hours and joins its coordination calls",
+        "section_ref": "5.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "liaison",
+          "national",
+          "report_rhythm"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "5.2"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "From Level 2, the National Liaison Officer sends a situation report to the national emergency authority duty desk every 12 hours and joins its coordination calls",
+        "section_ref": "5.2",
+        "reason": "estimate 3; anchor elements present: liaison, national, report_rhythm; missing: none"
+      }
+    },
+    {
+      "id": "7.1",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Within 3 hours of the declaration, the Water Utility duty manager orders hourly intake sampling and asks the city meteorological service for a bloom drift forecast",
+      "section_ref": "3.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Within 3 hours of the declaration, the Water Utility duty manager orders hourly intake sampling and asks the city meteorological service for a bloom drift forecast",
+        "section_ref": "3.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "position"
+        ],
+        "missing_core": [
+          "lead_time"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "3.2"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Within 3 hours of the declaration, the Water Utility duty manager orders hourly intake sampling and asks the city meteorological service for a bloom drift forecast",
+        "section_ref": "3.2",
+        "reason": "estimate 3; anchor elements present: position; missing: lead_time"
+      }
+    },
+    {
+      "id": "7.2",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "If the outage lasts beyond 7 days, the protracted phase begins: the Incident Commander reviews the rationing schedule daily, the Public Health Duty Director reviews waterborne illness reports daily, and the Logistics Cell Lead rotates tanker crews on 12-hour shifts",
+      "section_ref": "3.4",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "If the outage lasts beyond 7 days, the protracted phase begins: the Incident Commander reviews the rationing schedule daily, the Public Health Duty Director reviews waterborne illness reports daily, and the Logistics Cell Lead rotates tanker crews on 12-hour shifts",
+        "section_ref": "3.4",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "position",
+          "protracted"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "3.2",
+            "3.3",
+            "3.4",
+            "3.5"
+          ],
+          "xref_units": [
+            "B"
+          ],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "If the outage lasts beyond 7 days, the protracted phase begins: the Incident Commander reviews the rationing schedule daily, the Public Health Duty Director reviews waterborne illness reports daily, and the Logistics Cell Lead rotates tanker crews on 12-hour shifts",
+        "section_ref": "3.4",
+        "reason": "estimate 3; anchor elements present: position, protracted; missing: none"
+      }
+    },
+    {
+      "id": "7.3",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Decision point: the Incident Commander orders rationing when storage falls below 4 hours, after consulting the Emergency Operations Centre Manager",
+      "section_ref": "3.3",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Decision point: the Incident Commander orders rationing when storage falls below 4 hours, after consulting the Emergency Operations Centre Manager",
+        "section_ref": "3.3",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "decision_point",
+          "position"
+        ],
+        "missing_core": [
+          "handoff"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "3.2",
+            "3.3",
+            "3.4",
+            "3.5",
+            "7.1"
+          ],
+          "xref_units": [
+            "B"
+          ],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Decision point: the Incident Commander orders rationing when storage falls below 4 hours, after consulting the Emergency Operations Centre Manager",
+        "section_ref": "3.3",
+        "reason": "estimate 3; anchor elements present: decision_point, position; missing: handoff"
+      }
+    },
+    {
+      "id": "7.4",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Within 3 hours of the declaration, the Water Utility duty manager orders hourly intake sampling and asks the city meteorological service for a bloom drift forecast",
+      "section_ref": "3.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Within 3 hours of the declaration, the Water Utility duty manager orders hourly intake sampling and asks the city meteorological service for a bloom drift forecast",
+        "section_ref": "3.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "position",
+          "timing"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "3.2",
+            "3.3",
+            "3.4",
+            "3.5"
+          ],
+          "xref_units": [
+            "B"
+          ],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Within 3 hours of the declaration, the Water Utility duty manager orders hourly intake sampling and asks the city meteorological service for a bloom drift forecast",
+        "section_ref": "3.2",
+        "reason": "estimate 3; anchor elements present: position, timing; missing: none"
+      }
+    },
+    {
+      "id": "8.1",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "The Distribution Manager restores pressure district by district and flushes mains where needed, and the Public Health Duty Director samples the network before each district returns to normal supply",
+      "section_ref": "3.5",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The Distribution Manager restores pressure district by district and flushes mains where needed, and the Public Health Duty Director samples the network before each district returns to normal supply",
+        "section_ref": "3.5",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "continuity",
+          "position"
+        ],
+        "missing_core": [
+          "timing"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "3.5"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "The Distribution Manager restores pressure district by district and flushes mains where needed, and the Public Health Duty Director samples the network before each district returns to normal supply",
+        "section_ref": "3.5",
+        "reason": "estimate 3; anchor elements present: continuity, position; missing: timing"
+      }
+    },
+    {
+      "id": "8.2",
+      "score": 2,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 2.0,
+      "quote": "The Distribution Manager restores pressure district by district and flushes mains where needed, and the Public Health Duty Director samples the network before each district returns to normal supply",
+      "section_ref": "3.5",
+      "flags": [
+        "capped_by_cpu_heuristic:fewer than half of the anchor-3 elements found in the mapped sections"
+      ],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The Distribution Manager restores pressure district by district and flushes mains where needed, and the Public Health Duty Director samples the network before each district returns to normal supply",
+        "section_ref": "3.5",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "position"
+        ],
+        "missing_core": [
+          "sequence",
+          "standdown",
+          "trigger_quant"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "3.5"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "The Distribution Manager restores pressure district by district and flushes mains where needed, and the Public Health Duty Director samples the network before each district returns to normal supply",
+        "section_ref": "3.5",
+        "reason": "estimate 3; anchor elements present: position; missing: sequence, standdown, trigger_quant; final 2 after ceiling: fewer than half of the anchor-3 elements found in the mapped sections"
+      }
+    },
+    {
+      "id": "8.3",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": null,
+      "section_ref": null,
+      "flags": [
+        "no_supporting_evidence"
+      ],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": null,
+        "section_ref": null,
+        "role": "no_supporting_evidence",
+        "evidence": {
+          "region": {
+            "mode": "heading_a3",
+            "how": "heading",
+            "units": [
+              "C"
+            ],
+            "xref_units": [],
+            "rejected": [],
+            "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+          }
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": null,
+        "section_ref": null,
+        "reason": "estimate 2; no region sentence carries a required element"
+      }
+    },
+    {
+      "id": "8.4",
+      "score": 2,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 2.0,
+      "quote": "AST-0001 Al Sahil Desalination Plant: production and treated-water storage",
+      "section_ref": "C",
+      "flags": [
+        "capped_by_cpu_heuristic:fewer than half of the anchor-3 elements found in the mapped sections"
+      ],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "AST-0001 Al Sahil Desalination Plant: production and treated-water storage",
+        "section_ref": "C",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "facility_id"
+        ],
+        "missing_core": [
+          "date",
+          "score_check"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "C"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "AST-0001 Al Sahil Desalination Plant: production and treated-water storage",
+        "section_ref": "C",
+        "reason": "estimate 3; anchor elements present: facility_id; missing: date, score_check; final 2 after ceiling: fewer than half of the anchor-3 elements found in the mapped sections"
+      }
+    },
+    {
+      "id": "9.1",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Spending above AED 2 million needs the approval of the Director General of the Emergency Management Office",
+      "section_ref": "6.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Spending above AED 2 million needs the approval of the Director General of the Emergency Management Office",
+        "section_ref": "6.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "limit",
+          "position",
+          "procurement"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "6.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Spending above AED 2 million needs the approval of the Director General of the Emergency Management Office",
+        "section_ref": "6.1",
+        "reason": "estimate 3; anchor elements present: limit, position, procurement; missing: none"
+      }
+    },
+    {
+      "id": "9.2",
+      "score": 4,
+      "judge_scores": [
+        4
+      ],
+      "score_exact": 4.0,
+      "quote": "Tanker supply comes from the Water Utility fleet and from Al Sahil Haulage Company under supply agreement SUP-WU-2024-11, valid until 31 December 2027",
+      "section_ref": "6.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Tanker supply comes from the Water Utility fleet and from Al Sahil Haulage Company under supply agreement SUP-WU-2024-11, valid until 31 December 2027",
+        "section_ref": "6.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "agreement_ref",
+          "valid_until"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "4.4",
+            "6.1",
+            "6.2",
+            "B"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 4,
+        "quote": "Tanker supply comes from the Water Utility fleet and from Al Sahil Haulage Company under supply agreement SUP-WU-2024-11, valid until 31 December 2027",
+        "section_ref": "6.2",
+        "reason": "estimate 4; anchor elements present: agreement_ref, valid_until; missing: none"
+      }
+    },
+    {
+      "id": "9.3",
+      "score": 2,
+      "judge_scores": [
+        2
+      ],
+      "score_exact": 2.0,
+      "quote": "A decision log and a resource deployment log are kept during the response",
+      "section_ref": "6.3",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "A decision log and a resource deployment log are kept during the response",
+        "section_ref": "6.3",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "records"
+        ],
+        "missing_core": [
+          "position",
+          "retention",
+          "system"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "6.3"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 2,
+        "quote": "A decision log and a resource deployment log are kept during the response",
+        "section_ref": "6.3",
+        "reason": "estimate 2; anchor elements present: records; missing: position, retention, system"
+      }
+    },
+    {
+      "id": "10.1",
+      "score": 4,
+      "judge_scores": [
+        4
+      ],
+      "score_exact": 4.0,
+      "quote": "Plan owner: Director of Water Operations, Al Sahil Water Utility, who keeps the plan current, issues amendments and reports its status to the Emergency Management Office every 6 months",
+      "section_ref": "8.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Plan owner: Director of Water Operations, Al Sahil Water Utility, who keeps the plan current, issues amendments and reports its status to the Emergency Management Office every 6 months",
+        "section_ref": "8.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "keep_current",
+          "owner",
+          "position"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "8.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 4,
+        "quote": "Plan owner: Director of Water Operations, Al Sahil Water Utility, who keeps the plan current, issues amendments and reports its status to the Emergency Management Office every 6 months",
+        "section_ref": "8.1",
+        "reason": "estimate 4; anchor elements present: keep_current, owner, position; missing: none"
+      }
+    },
+    {
+      "id": "10.2",
+      "score": 4,
+      "judge_scores": [
+        4
+      ],
+      "score_exact": 4.0,
+      "quote": "This plan expires on 30 September 2028",
+      "section_ref": "8.1",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "This plan expires on 30 September 2028",
+        "section_ref": "8.1",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "expiry"
+        ],
+        "missing_core": [
+          "review_trigger"
+        ],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "8.1"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 4,
+        "quote": "This plan expires on 30 September 2028",
+        "section_ref": "8.1",
+        "reason": "estimate 4; anchor elements present: expiry; missing: review_trigger"
+      }
+    },
+    {
+      "id": "10.3",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "Distribution by position is in Annex D",
+      "section_ref": "8.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "Distribution by position is in Annex D",
+        "section_ref": "8.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "distribution",
+          "version"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "xref",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "8.2",
+            "D"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "Distribution by position is in Annex D",
+        "section_ref": "8.2",
+        "reason": "estimate 3; anchor elements present: distribution, version; missing: none"
+      }
+    },
+    {
+      "id": "10.4",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "The Arabic version is authoritative; the Planning Officer, Al Sahil Water Utility, checks that both language versions match before each issue",
+      "section_ref": "8.2",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The Arabic version is authoritative; the Planning Officer, Al Sahil Water Utility, checks that both language versions match before each issue",
+        "section_ref": "8.2",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "authoritative"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "8.2",
+            "D"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "The Arabic version is authoritative; the Planning Officer, Al Sahil Water Utility, checks that both language versions match before each issue",
+        "section_ref": "8.2",
+        "reason": "estimate 3; anchor elements present: authoritative; missing: none"
+      }
+    },
+    {
+      "id": "10.5",
+      "score": 3,
+      "judge_scores": [
+        3
+      ],
+      "score_exact": 3.0,
+      "quote": "The Water Utility runs a tabletop exercise each November and a full-scale tanker deployment exercise every second year, with the Water Utility Incident Commander, the Emergency Operations Centre Manager, the Plant Manager and the Distribution Manager taking part",
+      "section_ref": "8.3",
+      "flags": [],
+      "score_status": "cpu_estimate",
+      "evidence": {
+        "quote": "The Water Utility runs a tabletop exercise each November and a full-scale tanker deployment exercise every second year, with the Water Utility Incident Commander, the Emergency Operations Centre Manager, the Plant Manager and the Distribution Manager taking part",
+        "section_ref": "8.3",
+        "role": "supporting",
+        "quote_check": "ok",
+        "supports": [
+          "position",
+          "schedule",
+          "training"
+        ],
+        "missing_core": [],
+        "hedged": false,
+        "negated": false,
+        "evidence_type": "content",
+        "region": {
+          "mode": "heading_a3",
+          "how": "heading",
+          "units": [
+            "8.3"
+          ],
+          "xref_units": [],
+          "rejected": [],
+          "search_scope": "region units + one cross-reference hop; whole plan when the region has no topic evidence"
+        }
+      },
+      "automatic_fail": null,
+      "judge_assessment": {
+        "judge": "v12-strict (ordinal, C=0.1)",
+        "score": 3,
+        "quote": "The Water Utility runs a tabletop exercise each November and a full-scale tanker deployment exercise every second year, with the Water Utility Incident Commander, the Emergency Operations Centre Manager, the Plant Manager and the Distribution Manager taking part",
+        "section_ref": "8.3",
+        "reason": "estimate 3; anchor elements present: position, schedule, training; missing: none"
+      }
+    }
+  ],
+  "domain_scores": {
+    "1": 75.0,
+    "2": 81.25,
+    "3": 75.0,
+    "4": 75.0,
+    "5": 75.0,
+    "6": 75.0,
+    "7": 75.0,
+    "8": 56.25,
+    "9": 75.0,
+    "10": 85.0
+  },
+  "total": 74.63,
+  "automatic_fails": [],
+  "facility_flags": [
+    {
+      "section_ref": "3.2",
+      "asset_id": "AST-0001",
+      "claim": {
+        "field": "sub_asset:SA-INTAKE.units",
+        "value": 2
+      },
+      "record_value": 1
+    }
+  ],
+  "verdict_proposed": "Conditional",
+  "conditions": [
+    {
+      "criterion": null,
+      "text": "Correct the claim in Section 3.2: the plan states sub_asset:SA-INTAKE.units = 2, but the facility record for AST-0001 says 1",
+      "owner": null,
+      "due": null,
+      "facility_flag": {
+        "section_ref": "3.2",
+        "asset_id": "AST-0001"
+      }
+    },
+    {
+      "criterion": "8.4",
+      "text": "Name each relied-on facility and check its current score",
+      "owner": null,
+      "due": null
+    },
+    {
+      "criterion": "5.2",
+      "text": "Declare ideal, available and missing quantities per resource type, matching the inventory",
+      "owner": null,
+      "due": null
+    },
+    {
+      "criterion": "6.4",
+      "text": "Name the vulnerable groups and languages, how each is reached and who is responsible",
+      "owner": null,
+      "due": null
+    },
+    {
+      "criterion": "8.2",
+      "text": "Set measurable stand-down criteria, the deciding position and a demobilisation sequence",
+      "owner": null,
+      "due": null
+    },
+    {
+      "criterion": "8.3",
+      "text": "Identify each facility plan this plan depends on by title or ID",
+      "owner": null,
+      "due": null
+    },
+    {
+      "criterion": "9.3",
+      "text": "List the response records, who keeps each, the system used and the retention period",
+      "owner": null,
+      "due": null
+    }
+  ],
+  "refusal_reasons": [],
+  "inventory_findings": [
+    {
+      "ref": "B",
+      "sentence": "Tanker delivery: 42,000 m³ per day from day 2 (inventory records RES-0417 to RES-0420).",
+      "records": [
+        "RES-0417",
+        "RES-0418",
+        "RES-0419",
+        "RES-0420"
+      ],
+      "totals_by_unit": {
+        "m3/day": 31500.0
+      },
+      "claimed_by_unit": {
+        "m3/day": [
+          42000.0
+        ]
+      },
+      "possible_overstatement": [
+        "m3/day"
+      ],
+      "not_ready_or_limited": [
+        "RES-0420"
+      ],
+      "verified_over_6_months_ago": []
+    }
+  ],
+  "untested_assumptions": [
+    "Demand is 450,000 m³ per day against a plant capacity of 500,000 m³ per day",
+    "Treated-water storage of 450,000 m³, equal to 24 hours of demand, is full when the event starts",
+    "At least 3 of the 5 reverse-osmosis trains stay available during a partial failure",
+    "The tanker fleet can deliver 42,000 m³ per day from day 2"
+  ],
+  "review": {
+    "reviewer": null,
+    "verdict_final": null,
+    "overrides": []
+  },
+  "computed_at": "2026-09-10T11:00:00+04:00",
+  "weight_scored_4_pct": 12.07,
+  "review_flags": [
+    "inventory_quantity_overstated",
+    "criterion_8.2:capped_by_cpu_heuristic:fewer than half of the anchor-3 elements found in the mapped sections",
+    "criterion_8.3:no_supporting_evidence",
+    "criterion_8.4:capped_by_cpu_heuristic:fewer than half of the anchor-3 elements found in the mapped sections"
+  ],
+  "language_assessed": "en",
+  "cpu_context": {
+    "hazard_forecastable": true,
+    "relies_on_outside_help": true
+  },
+  "caps_applied": {
+    "5.2": [
+      2,
+      "a claimed quantity exceeds the cited inventory records (availability overstated)",
+      "code_arithmetic"
+    ],
+    "6.4": [
+      2,
+      "fewer than half of the anchor-3 elements found in the mapped sections",
+      "cpu_heuristic"
+    ],
+    "8.2": [
+      2,
+      "fewer than half of the anchor-3 elements found in the mapped sections",
+      "cpu_heuristic"
+    ],
+    "8.3": [
+      2,
+      "fewer than half of the anchor-3 elements found in the mapped sections",
+      "cpu_heuristic"
+    ],
+    "8.4": [
+      2,
+      "fewer than half of the anchor-3 elements found in the mapped sections",
+      "cpu_heuristic"
+    ],
+    "9.3": [
+      2,
+      "fewer than half of the anchor-3 elements found in the mapped sections",
+      "cpu_heuristic"
+    ]
+  },
+  "evidence_coverage": {
+    "supporting": 43,
+    "closest_passage_showing_gap": 0,
+    "absent": 0,
+    "no_supporting_evidence": 1,
+    "deterministic": 0,
+    "quote_rejected": 0
+  },
+  "experimental_schema": "cpu_single_judge_scorecard/1.0",
+  "assessment_profile": "STRICT_RELEASE_SINGLE",
+  "provenance": {
+    "rubric_sha256": "sha256:5446a5789ed1e744784842bfb1c35fc1b3ca7b1256a0d81ec61a856e994d391c",
+    "plan_sha256": {
+      "ar": "sha256:b53719d09b875ff8309e6e30b8de46e9c300cb84a7a17272e148385b2ec6de00",
+      "en": "sha256:f48d96f6718702b17f3aab9f91cd153269ec90ec2840aea3ae573b4c7198703d"
+    },
+    "code_sha256": "sha256:f69a707e50c7bd3806728ef3545b413a8227a0f485044a1c64dc3bd0543e4732",
+    "competition_eligibility": "Draft for a human reviewer. The marks come from one trained scoring model; the brief asks for two independent model families, so this entry counts only if the organisers accept a single model."
+  },
+  "experimental_schema_check": {
+    "id": "cpu_single_judge_scorecard/1.0",
+    "valid": true,
+    "errors": []
+  },
+  "scorecard_schema_check": {
+    "valid": false,
+    "errors": [
+      "[{'model': 'v12-strict (ordinal, C=0.1)', 'family': 'cpu:linear-ordinal-logistic (scikit-learn)', 'local': True, 'fitted_independently': True, 'sampling_temperature': 'not_applicable (deterministic CPU estimator; no sampling, no API call)', 'artifact_sha256': 'sha256:e14966979e24bbf97c1fbfdc4b20c8eb4b33ac9ef8481e72d571047a5c6791d2'}] is too short"
+    ],
+    "note": "the UNCHANGED official schema; a genuine one-judge record cannot satisfy its minimum of two judges"
+  },
+  "record_checks": {
+    "experimental_schema": {
+      "id": "cpu_single_judge_scorecard/1.0",
+      "valid": true,
+      "errors": []
+    },
+    "official_schema": {
+      "valid": false,
+      "errors": [
+        "[{'model': 'v12-strict (ordinal, C=0.1)', 'family': 'cpu:linear-ordinal-logistic (scikit-learn)', 'local': True, 'fitted_independently': True, 'sampling_temperature': 'not_applicable (deterministic CPU estimator; no sampling, no API call)', 'artifact_sha256': 'sha256:e14966979e24bbf97c1fbfdc4b20c8eb4b33ac9ef8481e72d571047a5c6791d2'}] is too short"
+      ]
+    },
+    "competition": {
+      "eligible": false,
+      "blockers": [
+        "fewer than two independent model families (one scoring model; no organiser exception recorded)",
+        "draft assessment record, not an official scorecard"
+      ]
+    }
+  }
+}
